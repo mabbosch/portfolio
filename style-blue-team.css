@@ -1,0 +1,654 @@
+/* =========================================================
+   BLUE TEAM
+   Estilos específicos de blue-team.html
+   La base general procede de style-proyectos2.css
+   ========================================================= */
+
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.blue-hero {
+    width: min(1180px, 88%);
+    min-height: 360px;
+    margin: 0 auto;
+
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 11, 18, 0.98) 0%,
+            rgba(3, 11, 18, 0.90) 35%,
+            rgba(3, 11, 18, 0.45) 70%,
+            rgba(3, 11, 18, 0.18) 100%
+        ),
+        url("images/blue-team-hero.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-bottom: 1px solid rgba(57, 194, 228, 0.35);
+}
+
+
+.hero-content {
+    width: 100%;
+    padding: 0 40px;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+.section-marker {
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    margin-bottom: 12px;
+
+    font-family: "JetBrains Mono", monospace;
+}
+
+.section-marker span {
+    color: #39c2e4;
+
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+.section-marker div {
+    width: 80px;
+    height: 1px;
+
+    background: #39c2e4;
+}
+
+
+.hero-label {
+    margin-bottom: 6px;
+
+    color: #39c2e4;
+
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72rem;
+
+    letter-spacing: 0.08em;
+}
+
+
+.blue-hero h1 {
+    margin: 0 0 14px;
+
+    color: #f4f8fa;
+
+    font-size: clamp(2.7rem, 5vw, 5rem);
+    font-weight: 700;
+
+    line-height: 1;
+    letter-spacing: -0.045em;
+}
+
+.blue-hero h1 span {
+    color: #39c2e4;
+}
+
+
+.hero-subtitle {
+    margin-bottom: 10px;
+
+    color: #dce8ed;
+
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+
+.hero-description {
+    max-width: 620px;
+
+    color: #9bb0bb;
+
+    font-size: 0.84rem;
+    line-height: 1.7;
+}
+
+
+.hero-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 7px;
+
+    margin-top: 18px;
+
+    font-family: "JetBrains Mono", monospace;
+}
+
+.hero-tags span {
+    padding: 4px 8px;
+
+    color: #8adcf0;
+
+    background: rgba(57, 194, 228, 0.05);
+
+    border: 1px solid rgba(57, 194, 228, 0.45);
+    border-radius: 3px;
+
+    font-size: 0.58rem;
+    letter-spacing: 0.04em;
+}
+
+
+/* =========================================================
+   CONTENEDOR DE SECCIONES
+   ========================================================= */
+
+.section-container {
+    width: 88%;
+    max-width: 1320px;
+
+    margin: 0 auto;
+}
+
+
+.blue-projects,
+.blue-stack {
+    padding: 55px 0;
+}
+
+
+/* =========================================================
+   TÍTULOS DE SECCIÓN
+   ========================================================= */
+
+.section-heading {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+
+.section-number {
+    color: #39c2e4;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.72rem;
+    font-weight: 600;
+}
+
+
+.section-heading h2 {
+    margin: 0;
+
+    color: #f4f8fa;
+
+    font-size: 1.55rem;
+    font-weight: 700;
+
+    letter-spacing: -0.025em;
+}
+
+.section-heading h2 span {
+    color: #39c2e4;
+}
+
+
+.section-heading p {
+    margin-top: 4px;
+
+    color: #8297a3;
+
+    font-size: 0.8rem;
+}
+
+
+/* =========================================================
+   PROYECTOS
+   ========================================================= */
+
+.blue-projects {
+    background: transparent;
+}
+
+
+.projects-grid {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 22px;
+}
+
+
+.project-card {
+    overflow: hidden;
+
+    display: flex;
+    flex-direction: column;
+
+    background: rgba(5, 14, 23, 0.90);
+
+    border: 1px solid rgba(57, 194, 228, 0.28);
+    border-radius: 6px;
+
+    transition:
+        transform 0.25s ease,
+        border-color 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+
+.project-card:not(.pending-card):hover {
+    transform: translateY(-4px);
+
+    border-color: rgba(57, 194, 228, 0.75);
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.18);
+}
+
+
+/* Imagen */
+
+.project-image {
+    height: 145px;
+
+    overflow: hidden;
+
+    border-bottom: 1px solid rgba(57, 194, 228, 0.18);
+}
+
+.project-image img {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+}
+
+
+/* Contenido */
+
+.project-content {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+
+    padding: 18px;
+}
+
+
+.project-top {
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+}
+
+
+.project-number {
+    color: #39c2e4;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.68rem;
+    font-weight: 600;
+}
+
+
+.project-content h3 {
+    margin: 5px 0 8px;
+
+    color: #f3f7f9;
+
+    font-size: 1rem;
+    font-weight: 650;
+
+    line-height: 1.35;
+}
+
+
+.project-content p {
+    min-height: 72px;
+
+    margin: 0;
+
+    color: #91a6b1;
+
+    font-size: 0.76rem;
+    line-height: 1.65;
+}
+
+
+/* Tags */
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 6px;
+
+    margin: 15px 0;
+
+    font-family: "JetBrains Mono", monospace;
+}
+
+.project-tags span {
+    padding: 4px 7px;
+
+    color: #8bd8e9;
+
+    background: rgba(57, 194, 228, 0.04);
+
+    border: 1px solid rgba(57, 194, 228, 0.35);
+    border-radius: 3px;
+
+    font-size: 0.55rem;
+}
+
+
+/* Botón */
+
+.project-button {
+    display: inline-block;
+
+    width: fit-content;
+
+    margin-top: auto;
+
+    padding: 7px 14px;
+
+    color: #7edcef;
+
+    background: transparent;
+
+    border: 1px solid rgba(57, 194, 228, 0.7);
+    border-radius: 3px;
+
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.65rem;
+
+    transition:
+        color 0.2s ease,
+        background 0.2s ease,
+        border-color 0.2s ease;
+}
+
+
+a.project-button:hover {
+    color: #ffffff;
+
+    background: rgba(57, 194, 228, 0.10);
+
+    border-color: #39c2e4;
+}
+
+
+/* =========================================================
+   PROYECTO PENDIENTE
+   ========================================================= */
+
+.pending-card {
+    opacity: 0.72;
+
+    border-color: rgba(130, 161, 176, 0.28);
+}
+
+
+.project-status {
+    color: #829faa;
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.56rem;
+
+    letter-spacing: 0.05em;
+}
+
+
+.project-button.disabled {
+    color: #718791;
+
+    border-color: rgba(113, 135, 145, 0.35);
+
+    cursor: default;
+}
+
+
+/* =========================================================
+   TECNOLOGÍAS
+   ========================================================= */
+
+.blue-stack {
+    position: relative;
+
+    background: transparent;
+
+    border-top: 1px solid rgba(57, 194, 228, 0.16);
+}
+
+
+.tech-grid {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 55px;
+}
+
+
+.tech-group h3 {
+    margin: 0 0 10px;
+
+    padding-bottom: 7px;
+
+    color: #48d8f1;
+
+    border-bottom: 1px solid rgba(57, 194, 228, 0.38);
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.76rem;
+    font-weight: 600;
+
+    letter-spacing: 0.04em;
+}
+
+
+.tech-group ul {
+    margin: 0;
+    padding: 0;
+
+    list-style: none;
+}
+
+
+.tech-group li {
+    margin: 5px 0;
+
+    color: #9fb0b9;
+
+    font-size: 0.74rem;
+}
+
+
+.tech-group li::before {
+    content: "> ";
+
+    color: #39c2e4;
+
+    font-family: "JetBrains Mono", monospace;
+}
+
+
+/* =========================================================
+   TERMINAL
+   ========================================================= */
+
+.stack-prompt {
+    margin-top: 40px;
+
+    padding-top: 18px;
+
+    color: #39c2e4;
+
+    border-top: 1px solid rgba(57, 194, 228, 0.18);
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.7rem;
+}
+
+
+.terminal-cursor {
+    display: inline-block;
+
+    width: 7px;
+    height: 13px;
+
+    margin-left: 5px;
+
+    vertical-align: -2px;
+
+    background: #48e9ff;
+
+    animation: blue-cursor 1s steps(1) infinite;
+}
+
+
+@keyframes blue-cursor {
+
+    50% {
+        opacity: 0;
+    }
+
+}
+
+
+/* =========================================================
+   FOOTER
+   ========================================================= */
+
+.footer {
+    width: 88%;
+    max-width: 1320px;
+
+    margin: 0 auto;
+
+    padding: 24px 0 30px;
+
+    display: flex;
+    justify-content: space-between;
+
+    color: #667e89;
+
+    border-top: 1px solid rgba(57, 194, 228, 0.12);
+
+    font-family: "JetBrains Mono", monospace;
+
+    font-size: 0.58rem;
+
+    letter-spacing: 0.04em;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .blue-hero {
+        min-height: 360px;
+
+        background-position: 65% center;
+    }
+
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .tech-grid {
+        grid-template-columns: repeat(2, 1fr);
+
+        gap: 35px;
+    }
+
+}
+
+
+@media (max-width: 560px) {
+
+    .blue-hero {
+        width: 92%;
+    }
+
+
+    .hero-content {
+        padding: 35px 20px;
+    }
+
+
+    .blue-hero h1 {
+        font-size: 2.6rem;
+    }
+
+
+    .hero-subtitle {
+        font-size: 0.82rem;
+    }
+
+
+    .tech-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+    .footer {
+        flex-direction: column;
+
+        gap: 8px;
+    }
+
+}
+.project-status {
+    color: #ff4d5f;
+
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.56rem;
+    font-weight: 600;
+
+    letter-spacing: 0.05em;
+
+    animation: status-blink 1.4s ease-in-out infinite;
+}
+
+@keyframes status-blink {
+    0%,
+    100% {
+        opacity: 1;
+        text-shadow: 0 0 7px rgba(255, 77, 95, 0.55);
+    }
+
+    50% {
+        opacity: 0.35;
+        text-shadow: none;
+    }
+}
