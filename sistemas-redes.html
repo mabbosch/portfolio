@@ -3,264 +3,227 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; frame-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="description" content="Proyectos de sistemas, redes e infraestructura de Marta Bargués.">
     <title>Sistemas y Redes | Marta Bargués</title>
-
-    <link rel="stylesheet" href="style-sistemas.css">
     <link rel="stylesheet" href="style-proyectos2.css">
+    <link rel="stylesheet" href="style-sistemas.css">
 </head>
 
 <body>
-
-    <!-- HEADER -->
-    <<header class="topbar">
-
-    <a class="brand" href="index.html">
-        <strong>MARTA BARGUÉS</strong>
-        <span>CIBERSEGURIDAD · SISTEMAS · REDES · CLOUD</span>
-    </a>
-
-    <nav class="main-nav">
-        <a href="index.html">INICIO</a>
-        <a href="proyectos2.html" class="active">PROYECTOS</a>
-        <a href="formacion.html">FORMACIÓN</a>
-        <a href="apuntes.html">APUNTES</a>
-        <a href="contacto.html">CONTACTO</a>
-    </nav>
-
+    <header class="topbar">
+        <a class="brand" href="index.html"><strong>MARTA BARGUÉS</strong><span>CIBERSEGURIDAD · SISTEMAS · REDES ·
+                CLOUD</span></a>
+        <nav class="main-nav" aria-label="Navegación principal"><a href="index.html">INICIO</a><a href="proyectos2.html"
+                class="active">PROYECTOS</a><a href="formacion.html">FORMACIÓN</a><a href="apuntes.html">APUNTES</a><a
+                href="contacto.html">CONTACTO</a></nav>
     </header>
-
-    <!-- HERO -->
     <main>
+        <section class="systems-hero" aria-labelledby="systems-title">
+            <div class="systems-hero-content">
+                <div class="systems-marker"><span>03</span><i></i></div>
+                <p class="systems-label">03 / SISTEMAS Y REDES</p>
+                <h1 id="systems-title">Sistemas / Redes<span>._</span></h1>
+                <p class="systems-subtitle">Infraestructura · Administración · Redes · Cloud</p>
+                <p class="systems-description">Proyectos de sistemas, redes y cloud realizados durante mi formación y en
+                    laboratorios personales.</p>
+                <div class="systems-tags">
+                    <span>LINUX</span><span>WINDOWS</span><span>NETWORKING</span><span>CLOUD</span><span>VIRTUALIZACIÓN</span><span>FIREWALLS</span>
+                </div>
+            </div>
+        </section>
+        <section class="systems-projects" aria-labelledby="systems-projects-title">
+            <div class="systems-heading"><span class="systems-index">04</span>
+                <div>
+                    <h2 id="systems-projects-title">PROYECTOS DESTACADOS<span>._</span></h2>
+                    <p>Laboratorios de administración de sistemas, infraestructura y redes.</p>
+                </div>
+            </div>
+            <div class="systems-grid">
 
-        <section class="hero">
+                <article class="systems-card">
+                    <div class="systems-card-image"><img src="images/windows-deployment.png"
+                            alt="Despliegue automatizado de Windows" loading="lazy"></div>
+                    <div class="systems-card-content">
+                        <div class="systems-card-top"><span class="systems-card-number">01</span><span
+                                class="systems-status">● EN CURSO</span></div>
+                        <h3>Despliegue automatizado de Windows</h3>
+                        <p>Configuración de Windows Server, Active Directory, DNS, DHCP y WDS para automatizar la
+                            instalación de equipos mediante PXE.</p>
+                        <div class="systems-card-tags"><span>WINDOWS SERVER</span><span>ACTIVE
+                                DIRECTORY</span><span>WDS</span><span>PXE</span></div><a class="systems-card-link"
+                            href="proyecto.html?id=windows">
+                            Ver proyecto ↗
+                        </a>
+                    </div>
+                </article>
+                <article class="systems-card">
+                    <div class="systems-card-image"><img src="images/pfsense-dmz.png"
+                            alt="Segmentación de red con pfSense" loading="lazy"></div>
+                    <div class="systems-card-content">
+                        <div class="systems-card-top"><span class="systems-card-number">02</span></div>
+                        <h3>Segmentación de red con pfSense</h3>
+                        <p>Diseño de una red segmentada con firewall pfSense, zona DMZ y reglas de acceso entre redes.
+                        </p>
+                        <div class="systems-card-tags"><span>PFSENSE</span><span>FIREWALL</span><span>DMZ</span><span>NAT</span></div>
+                            <a class="systems-card-link" href="proyecto.html?id=dmz">
+                                Ver proyecto ↗
+                            </a>
+                    </div>
+                </article>
+                <article class="systems-card">
+                    <div class="systems-card-image"><img src="images/packet-tracer-network.png"
+                            alt="Red empresarial con Packet Tracer" loading="lazy"></div>
+                    <div class="systems-card-content">
+                        <div class="systems-card-top"><span class="systems-card-number">03</span></div>
+                        <h3>Red empresarial con Packet Tracer</h3>
+                        <p>Simulación de una infraestructura empresarial con VLAN, enrutamiento OSPF, DHCP Relay y NAT.
+                        </p>
+                        <div class="systems-card-tags"><span>PACKET
+                                TRACER</span><span>VLAN</span><span>OSPF</span><span>DHCP RELAY</span></div><span
+                            class="systems-card-link systems-card-link-disabled"
+                            title="Enlace pendiente de añadir">Documentación pendiente</span>
+                    </div>
+                </article>
+                <article class="systems-card">
+                    <div class="systems-card-image"><img src="images/honeypot-aws.png"
+                            alt="Honeypot en AWS con Cowrie y Wazuh" loading="lazy"></div>
+                    <div class="systems-card-content">
+                        <div class="systems-card-top"><span class="systems-card-number">04</span></div>
+                        <h3>Honeypot en AWS con Cowrie y Wazuh</h3>
+                        <p>Despliegue de servicios en AWS y conexión segura para recoger y analizar actividad de un
+                            honeypot.</p>
+                        <div class="systems-card-tags">
+                            <span>AWS</span><span>LINUX</span><span>WIREGUARD</span><span>WAZUH</span>
+                        </div><a class="systems-card-link" href="proyecto.html?id=honeypot">Ver proyecto ↗</a>
+                    </div>
+                </article>
+                <article class="systems-card systems-coming">
+                    <div class="systems-card-content"><span class="systems-card-number">05</span>
+                        <div class="systems-coming-terminal">
+                            <span>marta@portfolio:~/projects$</span><br>./next_project.sh<br><em>&gt; Preparando nuevo
+                                laboratorio...</em>
+                        </div>
+                        <h3>Próximo proyecto</h3>
+                        <p>Un nuevo laboratorio de sistemas y redes en preparación.</p><span class="systems-status">●
+                            PRÓXIMAMENTE</span>
+                    </div>
+                </article>
+                <!-- AWS Y WIREGUARD -->
+                <article class="systems-card">
 
-            <div class="hero-overlay"></div>
-
-            <div class="hero-content">
-
-                <span class="section-number">03</span>
-
-                <div class="hero-text">
-
-                    <h1>SISTEMAS / REDES</h1>
-
-                    <h2>
-                        Infraestructura, administración<br>
-                        y redes.<span class="cursor">_</span>
-                    </h2>
-
-                    <p>
-                        Proyectos de sistemas, redes y cloud realizados
-                        durante mi formación y en laboratorios personales.
-                    </p>
-
-                    <div class="tags">
-                        <span>LINUX</span>
-                        <span>WINDOWS</span>
-                        <span>NETWORKING</span>
-                        <span>CLOUD</span>
-                        <span>VIRTUALIZACIÓN</span>
-                        <span>FIREWALLS</span>
+                    <div class="systems-card-image">
+                        <img src="images/vpn.png" alt="Infraestructura en AWS con acceso mediante VPN" loading="lazy">
                     </div>
 
-                </div>
+                    <div class="systems-card-content">
 
+                        <div class="systems-card-top">
+                            <span class="systems-card-number">06</span>
+                        </div>
+
+                        <h3>Infraestructura segura en AWS</h3>
+
+                        <p>
+                            Despliegue de una red en AWS con acceso mediante
+                            WireGuard, securización del servidor y
+                            monitorización con CloudWatch.
+                        </p>
+
+                        <div class="systems-card-tags">
+                            <span>AWS</span>
+                            <span>WIREGUARD</span>
+                            <span>DOCKER</span>
+                            <span>CLOUDWATCH</span>
+                        </div>
+
+                        <a class="systems-card-link" href="proyecto.html?id=aws">
+                            Ver proyecto ↗
+                        </a>
+
+                    </div>
+
+                </article>
             </div>
-
         </section>
-        <!-- =================================================
-     PROYECTO DESTACADO
-     ================================================= -->
-
-<section class="featured-project">
-
-    <div class="featured-header">
-        <span class="featured-star">★</span>
-        <h2>PROYECTO DESTACADO</h2>
-        <div class="featured-line"></div>
-        <span class="project-counter" id="projectCounter">01 / 05</span>
-    </div>
-
-
-    <div class="featured-body">
-
-        <!-- INFORMACIÓN -->
-
-        <div class="featured-info">
-
-            <span class="project-number"id="projectNumber">01</span>
-            <span class="project-status" id="projectStatus"></span>
-
-            <h3 id="projectTitle">
-                Honeypot en AWS<br>
-                con Cowrie y Wazuh
-            </h3>
-
-            
-
-            <div class="project-tags" id="projectTags">
-                <span>AWS</span>
-                <span>LINUX</span>
-                <span>WIREGUARD</span>
-                <span>NGINX</span>
-                <span>WAZUH</span>
-                <span>NETWORKING</span>
+        <section class="systems-stack" aria-labelledby="systems-stack-title">
+            <div class="systems-heading"><span class="systems-index">05</span>
+                <div>
+                    <h2 id="systems-stack-title">TECNOLOGÍAS Y ENTORNOS<span>._</span></h2>
+                    <p>Herramientas y tecnologías utilizadas en mis proyectos de sistemas, redes e infraestructura.</p>
+                </div>
             </div>
-
-            <a href="https://github.com/mabbosch/honeypot-aws-cowrie-wazuh"
-                class="project-button"
-                target="_blank"
-                rel="noopener noreferrer">
-                    Ver en GitHub →
-                </a>
-
-        </div>
-
-
-        <!-- ARQUITECTURA -->
-
-        <div class="featured-architecture" id="projectArchitecture">
-
-            <img src="images/honeypot-aws.png"
-            alt="Honeypot desplegado en AWS con Cowrie, WireGuard y Wazuh"
-            class="project-image">
-         `
-
-            
-
-
-                
-
-         
-        </div>
-
-    </div>
-
-
-    <!-- FLECHAS DEL FUTURO CARRUSEL -->
-
-    <button class="carousel-arrow arrow-left"
-        id="prevProject"
-        aria-label="Proyecto anterior">
-    ‹
-    </button>
-
-    <button class="carousel-arrow arrow-right"
-        id="nextProject"
-        aria-label="Proyecto siguiente">
-    ›
-    </button>
-</section>
-<!-- =====================================================
-     TECNOLOGÍAS Y ENTORNOS
-     ===================================================== -->
-
-<section class="tech-stack">
-
-    <div class="tech-stack-container">
-
-        <div class="tech-stack-header">
-            <span class="section-number">04</span>
-            <span class="section-line"></span>
-        </div>
-
-        <div class="tech-stack-top">
-
-            <div class="tech-stack-intro">
-                <h2>TECNOLOGÍAS Y ENTORNOS<span>._</span></h2>
-
-                <p>
-                    Herramientas y tecnologías utilizadas en mis proyectos
-                    de sistemas, redes e infraestructura.
-                </p>
+            <div class="systems-tech-grid">
+                <div class="systems-tech-group">
+                    <h3>SISTEMAS</h3>
+                    <ul>
+                        <li>Linux</li>
+                        <li>Windows Server</li>
+                        <li>Active Directory</li>
+                        <li>Bash</li>
+                        <li>PowerShell</li>
+                    </ul>
+                </div>
+                <div class="systems-tech-group">
+                    <h3>REDES</h3>
+                    <ul>
+                        <li>TCP/IP</li>
+                        <li>VLAN</li>
+                        <li>OSPF</li>
+                        <li>DHCP / Relay</li>
+                        <li>NAT</li>
+                        <li>VPN</li>
+                    </ul>
+                </div>
+                <div class="systems-tech-group">
+                    <h3>CLOUD</h3>
+                    <ul>
+                        <li>AWS</li>
+                        <li>EC2</li>
+                        <li>VPC</li>
+                        <li>WireGuard</li>
+                        <li>Nginx</li>
+                    </ul>
+                </div>
+                <div class="systems-tech-group">
+                    <h3>SERVICIOS</h3>
+                    <ul>
+                        <li>DNS</li>
+                        <li>DHCP</li>
+                        <li>WDS / PXE</li>
+                        <li>Nginx</li>
+                        <li>MySQL / MariaDB</li>
+                    </ul>
+                </div>
+                <div class="systems-tech-group">
+                    <h3>SEGURIDAD</h3>
+                    <ul>
+                        <li>pfSense</li>
+                        <li>Firewall</li>
+                        <li>DMZ</li>
+                        <li>Honeypot / Cowrie</li>
+                        <li>Wazuh</li>
+                        <li>VPN</li>
+                    </ul>
+                </div>
+                <div class="systems-tech-group">
+                    <h3>HERRAMIENTAS</h3>
+                    <ul>
+                        <li>VirtualBox</li>
+                        <li>Packet Tracer</li>
+                        <li>Wireshark</li>
+                        <li>Git / GitHub</li>
+                        <li>Remmina</li>
+                    </ul>
+                </div>
             </div>
-
-        </div>
-
-
-        <div class="tech-grid">
-
-            <div class="tech-group">
-                <h3>SISTEMAS</h3>
-                <ul>
-                    <li>Linux</li>
-                    <li>Windows Server</li>
-                    <li>Active Directory</li>
-                    <li>Bash</li>
-                    <li>PowerShell</li>
-                </ul>
-            </div>
-
-            <div class="tech-group">
-                <h3>REDES</h3>
-                <ul>
-                    <li>TCP/IP</li>
-                    <li>VLAN</li>
-                    <li>OSPF</li>
-                    <li>DHCP / Relay</li>
-                    <li>NAT</li>
-                    <li>VPN</li>
-                </ul>
-            </div>
-
-            <div class="tech-group">
-                <h3>CLOUD</h3>
-                <ul>
-                    <li>AWS</li>
-                    <li>EC2</li>
-                    <li>VPC</li>
-                    <li>WireGuard</li>
-                    <li>Nginx</li>
-                </ul>
-            </div>
-
-            <div class="tech-group">
-                <h3>SERVICIOS</h3>
-                <ul>
-                    <li>DNS</li>
-                    <li>DHCP</li>
-                    <li>WDS / PXE</li>
-                    <li>Nginx</li>
-                    <li>MySQL / MariaDB</li>
-                </ul>
-            </div>
-
-            <div class="tech-group">
-                <h3>SEGURIDAD</h3>
-                <ul>
-                    <li>pfSense</li>
-                    <li>Firewall</li>
-                    <li>DMZ</li>
-                    <li>Honeypot / Cowrie</li>
-                    <li>Wazuh</li>
-                    <li>VPN</li>
-                </ul>
-            </div>
-
-            <div class="tech-group">
-                <h3>HERRAMIENTAS</h3>
-                <ul>
-                    <li>VirtualBox</li>
-                    <li>Packet Tracer</li>
-                    <li>Wireshark</li>
-                    <li>Git / GitHub</li>
-                    <li>Remmina</li>
-                </ul>
-            </div>
-        
-        </div>
-        <div class="stack-prompt">
-            <span>marta@portfolio:~/systems$</span>
-            <span class="stack-cursor"></span>
-        </div>
-    </div>
-
-</section>
-
+            <div class="systems-prompt">marta@portfolio:~/systems$ <span class="systems-cursor"
+                    aria-hidden="true"></span></div>
+        </section>
     </main>
-    <script src="sistemas-redes.js"></script>
-
+    <footer class="systems-footer"><span>© 2026 Marta Bargués</span><span>SISTEMAS · REDES · CLOUD</span></footer>
 </body>
+
 </html>

@@ -1,6 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
-
 /* ==================================================
    VARIABLES
    ================================================== */
@@ -17,7 +16,6 @@
     --line: #194252;
     --max: 1440px;
 }
-
 
 /* ==================================================
    GENERAL
@@ -59,7 +57,6 @@ a {
     text-decoration: none;
 }
 
-
 /* ==================================================
    HEADER
    ================================================== */
@@ -91,14 +88,12 @@ a {
     backdrop-filter: blur(14px);
 }
 
-
 .brand {
     display: flex;
     flex-direction: column;
 
     gap: 4px;
 }
-
 
 .brand strong {
     font:
@@ -109,7 +104,6 @@ a {
 
     letter-spacing: 0.045em;
 }
-
 
 .brand span {
     color: #82a1b0;
@@ -123,7 +117,6 @@ a {
     letter-spacing: 0.08em;
 }
 
-
 /* NAVEGACIÓN */
 
 .main-nav {
@@ -132,7 +125,6 @@ a {
 
     gap: 28px;
 }
-
 
 .main-nav a {
     position: relative;
@@ -152,12 +144,10 @@ a {
     letter-spacing: 0.055em;
 }
 
-
 .main-nav a:hover,
 .main-nav a.active {
     color: var(--cyan);
 }
-
 
 .main-nav a.active::after {
     content: "";
@@ -178,7 +168,6 @@ a {
         0 0 10px rgba(22, 215, 239, 0.55);
 }
 
-
 /* ==================================================
    CONTENIDO PRINCIPAL
    ================================================== */
@@ -192,7 +181,6 @@ main {
         0
         28px;
 }
-
 
 .contact-layout {
     display: grid;
@@ -210,7 +198,6 @@ main {
         60px;
 }
 
-
 /* ==================================================
    COLUMNA IZQUIERDA
    ================================================== */
@@ -226,7 +213,6 @@ main {
 
     letter-spacing: 0.12em;
 }
-
 
 .contact-copy h1 {
     margin:
@@ -245,7 +231,6 @@ main {
     letter-spacing: -0.055em;
 }
 
-
 .contact-copy h1 span {
     color: var(--cyan);
 
@@ -253,7 +238,6 @@ main {
         0 0 22px
         rgba(22, 215, 239, 0.22);
 }
-
 
 .contact-copy > p {
     max-width: 520px;
@@ -268,7 +252,6 @@ main {
 
     line-height: 1.65;
 }
-
 
 /* ==================================================
    OPEN TO WORK
@@ -313,7 +296,6 @@ main {
     letter-spacing: 0.13em;
 }
 
-
 .open-work i {
     width: 10px;
     height: 10px;
@@ -328,7 +310,6 @@ main {
         rgba(0, 233, 145, 0.75);
 }
 
-
 /* ==================================================
    DATOS DE CONTACTO
    ================================================== */
@@ -339,7 +320,6 @@ main {
     display: flex;
     flex-direction: column;
 }
-
 
 .contact-row {
     min-height: 61px;
@@ -363,18 +343,15 @@ main {
         monospace;
 }
 
-
 .contact-row strong {
     font-size: 0.64rem;
 
     letter-spacing: 0.05em;
 }
 
-
 .contact-row .cyan {
     color: var(--cyan);
 }
-
 
 .contact-row .line {
     height: 1px;
@@ -387,7 +364,6 @@ main {
         );
 }
 
-
 .contact-row > span:nth-child(3) {
     color: #a9c0cb;
 
@@ -397,7 +373,6 @@ main {
 
     white-space: nowrap;
 }
-
 
 /* BOTONES PEQUEÑOS */
 
@@ -438,7 +413,6 @@ main {
         transform 0.2s ease;
 }
 
-
 .contact-row button:hover,
 .contact-row a:hover {
     background:
@@ -454,7 +428,6 @@ main {
         0 0 18px
         rgba(22, 215, 239, 0.14);
 }
-
 
 /* ==================================================
    FORMULARIO
@@ -483,7 +456,6 @@ main {
         rgba(0, 0, 0, 0.25);
 }
 
-
 /* línea violeta superior */
 
 .form-shell::before {
@@ -504,7 +476,6 @@ main {
             transparent
         );
 }
-
 
 /* CABECERA FORMULARIO */
 
@@ -536,13 +507,11 @@ main {
         0.08em;
 }
 
-
 .form-title div {
     display: flex;
 
     gap: 7px;
 }
-
 
 .form-title i {
     width: 7px;
@@ -554,13 +523,11 @@ main {
         var(--cyan);
 }
 
-
 .form-title i:nth-child(2),
 .form-title i:nth-child(3) {
     background:
         var(--purple);
 }
-
 
 /* ==================================================
    CAMPOS DEL FORMULARIO
@@ -572,7 +539,6 @@ form {
         25px;
 }
 
-
 .two-fields {
     display: grid;
 
@@ -582,14 +548,12 @@ form {
     gap: 18px;
 }
 
-
 label {
     display: block;
 
     margin-bottom:
         21px;
 }
-
 
 label > span {
     display: block;
@@ -610,12 +574,10 @@ label > span {
         0.06em;
 }
 
-
 label b {
     color:
         #ff526c;
 }
-
 
 input,
 textarea {
@@ -649,7 +611,6 @@ textarea {
         background 0.2s ease;
 }
 
-
 input {
     height:
         47px;
@@ -657,7 +618,6 @@ input {
     padding:
         0 14px;
 }
-
 
 textarea {
     min-height:
@@ -670,13 +630,11 @@ textarea {
         vertical;
 }
 
-
 input::placeholder,
 textarea::placeholder {
     color:
         #668b9c;
 }
-
 
 input:focus,
 textarea:focus {
@@ -690,7 +648,6 @@ textarea:focus {
         0 0 0 2px
         rgba(22, 215, 239, 0.07);
 }
-
 
 /* ==================================================
    BOTÓN ENVIAR
@@ -742,7 +699,6 @@ textarea:focus {
         box-shadow 0.2s ease;
 }
 
-
 .submit-button:hover {
     transform:
         translateY(-2px);
@@ -752,7 +708,6 @@ textarea:focus {
         rgba(184, 77, 242, 0.15);
 }
 
-
 .submit-button em {
     color:
         var(--cyan);
@@ -760,7 +715,6 @@ textarea:focus {
     font-style:
         normal;
 }
-
 
 .form-note {
     margin:
@@ -778,7 +732,6 @@ textarea:focus {
         "JetBrains Mono",
         monospace;
 }
-
 
 /* ==================================================
    FINAL DEL PORTFOLIO
@@ -799,7 +752,6 @@ textarea:focus {
     text-align:
         center;
 }
-
 
 .end-code {
     position:
@@ -830,7 +782,6 @@ textarea:focus {
         monospace;
 }
 
-
 .portfolio-end h2 {
     margin:
         7px 0
@@ -845,7 +796,6 @@ textarea:focus {
     letter-spacing:
         0.09em;
 }
-
 
 .heart-line {
     display:
@@ -864,7 +814,6 @@ textarea:focus {
         17px;
 }
 
-
 .heart-line span {
     width:
         110px;
@@ -880,7 +829,6 @@ textarea:focus {
         );
 }
 
-
 .heart-line span:last-child {
     background:
         linear-gradient(
@@ -889,7 +837,6 @@ textarea:focus {
             var(--cyan)
         );
 }
-
 
 .heart-line b {
     color:
@@ -901,7 +848,6 @@ textarea:focus {
     font-weight:
         400;
 }
-
 
 .portfolio-end p {
     margin:
@@ -917,12 +863,10 @@ textarea:focus {
         monospace;
 }
 
-
 .portfolio-end p > span:first-child {
     color:
         #90aab6;
 }
-
 
 /* CURSOR */
 
@@ -937,7 +881,6 @@ textarea:focus {
         infinite;
 }
 
-
 @keyframes blink {
 
     50% {
@@ -946,7 +889,6 @@ textarea:focus {
     }
 
 }
-
 
 /* ==================================================
    RESPONSIVE
@@ -979,7 +921,6 @@ textarea:focus {
 
 }
 
-
 @media (max-width: 850px) {
 
     .topbar {
@@ -996,7 +937,6 @@ textarea:focus {
             10px;
     }
 
-
     .main-nav {
         width:
             100%;
@@ -1008,7 +948,6 @@ textarea:focus {
             20px;
     }
 
-
     .main-nav a {
         padding:
             10px 0
@@ -1018,7 +957,6 @@ textarea:focus {
             nowrap;
     }
 
-
     .main-nav a.active::after {
         bottom:
             4px;
@@ -1026,14 +964,12 @@ textarea:focus {
 
 }
 
-
 @media (max-width: 650px) {
 
     main {
         padding:
             0 18px;
     }
-
 
     .contact-layout {
         padding-top:
@@ -1046,7 +982,6 @@ textarea:focus {
             0;
     }
 
-
     .contact-copy h1 {
         margin-top:
             30px;
@@ -1055,18 +990,15 @@ textarea:focus {
             3.4rem;
     }
 
-
     .two-fields {
         grid-template-columns:
             1fr;
     }
 
-
     form {
         padding:
             24px 18px;
     }
-
 
     .submit-button {
         width:
@@ -1076,12 +1008,10 @@ textarea:focus {
             0;
     }
 
-
     .form-note {
         text-align:
             left;
     }
-
 
     .contact-row {
         grid-template-columns:
@@ -1096,7 +1026,6 @@ textarea:focus {
             8px 0;
     }
 
-
     .contact-row .line {
         display:
             none;
@@ -1104,14 +1033,12 @@ textarea:focus {
 
 }
 
-
 @media (max-width: 480px) {
 
     .contact-copy h1 {
         font-size:
             2.85rem;
     }
-
 
     .portfolio-end h2 {
         font-size:
@@ -1121,10 +1048,10 @@ textarea:focus {
             1.5;
     }
 
-
     .heart-line span {
         width:
             60px;
     }
 
 }
+.honeypot-field { display:none; }

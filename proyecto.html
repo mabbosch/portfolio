@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; frame-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description"
+    content="Laboratorio de infraestructura de red segura con DMZ de Marta Bargués Bosch. Documentación del proyecto integrada en el portfolio.">
+  <title>Proyecto | Marta Bargués</title>
+  <link rel="stylesheet" href="style-proyecto.css">
+  <script src="proyectos.js" defer></script>
+</head>
+
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="topbar">
+    <a class="brand" href="index.html">MARTA BARGUÉS<span>CIBERSEGURIDAD · SISTEMAS · REDES ·
+        CLOUD</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a class="active" href="proyectos2.html"
+        aria-current="location">Proyectos</a>
+      <a href="formacion.html">Formación</a>
+      <a href="apuntes.html">Apuntes</a>
+      <a href="contacto.html">Contacto</a>
+    </nav>
+  </header>
+  <main id="contenido" class="container">
+    <section id="error-proyecto" class="panel summary" hidden aria-labelledby="titulo-error">
+      <div>
+        <h1 id="titulo-error">Proyecto no encontrado</h1>
+        <p>El enlace no corresponde a un proyecto disponible.</p><a
+          href="proyectos2.html">Volver a los proyectos →</a>
+      </div>
+    </section>
+    <div id="ficha-proyecto" hidden>
+      <nav class="breadcrumb" aria-label="Ruta de navegación"><a
+          href="index.html">Portfolio</a><span aria-hidden="true">/</span><a
+          id="categoria-enlace"></a><span aria-hidden="true">/</span><span id="nombre-corto"></span></nav>
+      <section class="hero" aria-labelledby="titulo">
+        <div class="hero-copy">
+          <p class="eyebrow" id="categoria"></p>
+          <h1 id="titulo"><span id="nombre-proyecto"></span><span class="coral">.</span></h1>
+          <p class="intro" id="introduccion"></p>
+          <ul class="tags" id="tecnologias" aria-label="Tecnologías utilizadas"></ul>
+        </div><img class="hero-image" id="imagen-proyecto" width="640" height="420" alt="">
+      </section>
+      <section class="summary panel" aria-labelledby="resumen"><span class="section-number" aria-hidden="true">01</span>
+        <div>
+          <h2 id="resumen">Sobre el proyecto</h2>
+          <p id="descripcion"></p>
+        </div>
+      </section>
+      <section class="documentation panel" aria-labelledby="documentacion">
+        <div class="document-header">
+          <div>
+            <p class="eyebrow">MEMORIA DEL LABORATORIO</p>
+            <h2 id="documentacion">Documentación del proyecto</h2>
+            <p>Consulta el documento completo, la configuración y las pruebas realizadas.</p>
+          </div>
+          <div class="actions"><a class="button secondary" id="abrir-pdf" target="_blank" rel="noopener noreferrer">Abrir PDF
+              ↗<span class="sr-only"> en otra pestaña</span></a><a class="button primary" id="descargar-pdf">↓ Descargar
+              PDF</a></div>
+        </div><iframe class="pdf-viewer" id="visor-pdf" title="Documentación del proyecto"></iframe>
+        <p class="viewer-help">Si el documento no se muestra, puedes <a id="alternativa-pdf" target="_blank"
+            rel="noopener noreferrer">abrir el PDF en otra pestaña</a> o descargarlo.</p>
+        <p class="viewer-help" id="repositorio-fila" hidden><a id="repositorio" target="_blank" rel="noopener noreferrer">Ver
+            archivos del proyecto en GitHub ↗</a></p>
+      </section>
+      <nav class="project-nav" aria-label="Otros proyectos"><a id="volver-categoria"></a><a
+          href="proyectos2.html">Ver más proyectos →</a></nav>
+    </div>
+    <noscript>
+      <section class="panel summary">
+        <div>
+          <h1>Documentación de proyectos</h1>
+          <p>Activa JavaScript para mostrar la ficha y su visor, o consulta los documentos directamente:</p>
+          <p><a href="proyectos/dmz.pdf">Red segura con DMZ (PDF)</a> ·
+          <a href="proyectos/Honeypot.pdf">Honeypot (PDF)</a> ·
+          <a href="proyectos/analisis.pdf">Análisis de malware (PDF)</a> ·
+          <a href="proyectos/auditoria-tecnica.pdf">Auditoría técnica (PDF)</a> ·
+          <a href="proyectos/phishing.pdf">Phishing (PDF)</a> ·
+          <a href="proyectos/despliegue-windows.pdf">Despliegue de Windows (PDF)</a> ·
+          <a href="proyectos/Deception.pdf">Deception (PDF)</a> ·
+          <a href="proyectos/aws-wireguard.pdf">AWS y WireGuard (PDF)</a></p>
+        </div>
+      </section>
+    </noscript>
+  </main>
+  <footer class="container footer">Marta Bargués Bosch · Sistemas, redes y ciberseguridad</footer>
+</body>
+
+</html>

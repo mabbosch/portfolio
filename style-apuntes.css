@@ -1,10 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
 
-
 /* ==================================================
    VARIABLES
    ================================================== */
-
 
 :root {
     --bg: #030b12;
@@ -59,7 +57,6 @@ a {
     text-decoration: none;
 }
 
-
 /* ==================================================
    HEADER
    ================================================== */
@@ -90,7 +87,6 @@ a {
     backdrop-filter: blur(14px);
 }
 
-
 .brand {
     display: flex;
     flex-direction: column;
@@ -99,7 +95,6 @@ a {
 
     flex: 0 0 auto;
 }
-
 
 .brand strong {
     font:
@@ -110,7 +105,6 @@ a {
 
     letter-spacing: 0.045em;
 }
-
 
 .brand span {
     color: #82a1b0;
@@ -124,7 +118,6 @@ a {
     letter-spacing: 0.08em;
 }
 
-
 /* NAVEGACIÓN */
 
 .main-nav {
@@ -133,7 +126,6 @@ a {
 
     gap: 28px;
 }
-
 
 .main-nav a {
     position: relative;
@@ -153,12 +145,10 @@ a {
     letter-spacing: 0.055em;
 }
 
-
 .main-nav a:hover,
 .main-nav a.active {
     color: var(--cyan);
 }
-
 
 .main-nav a.active::after {
     content: "";
@@ -180,7 +170,6 @@ a {
         rgba(22, 215, 239, 0.55);
 }
 
-
 /* ==================================================
    PÁGINA
    ================================================== */
@@ -193,7 +182,6 @@ main {
     padding:
         0 28px;
 }
-
 
 /* ==================================================
    HERO
@@ -216,7 +204,6 @@ main {
         1px solid rgba(31, 76, 93, 0.55);
 }
 
-
 .hero-copy {
     position: relative;
 
@@ -225,7 +212,6 @@ main {
     padding:
         45px 0;
 }
-
 
 .eyebrow {
     color: var(--cyan);
@@ -238,7 +224,6 @@ main {
 
     letter-spacing: 0.12em;
 }
-
 
 .hero-copy h1 {
     margin:
@@ -257,7 +242,6 @@ main {
     letter-spacing: -0.045em;
 }
 
-
 .hero-copy h1 span {
     color: var(--violet);
 
@@ -265,7 +249,6 @@ main {
         0 0 26px
         rgba(124, 109, 242, 0.14);
 }
-
 
 .hero-copy p {
     max-width: 470px;
@@ -280,7 +263,6 @@ main {
 
     line-height: 1.65;
 }
-
 
 /* ==================================================
    BOTÓN NOTION
@@ -333,13 +315,11 @@ main {
         box-shadow 0.2s ease;
 }
 
-
 .notion-button b {
     color: var(--violet-light);
 
     font-weight: 600;
 }
-
 
 .notion-button:hover {
     transform:
@@ -352,7 +332,6 @@ main {
         0 0 26px
         rgba(124, 109, 242, 0.14);
 }
-
 
 /* LOGO NOTION */
 
@@ -385,7 +364,6 @@ main {
         rotate(-3deg);
 }
 
-
 /* ==================================================
    IMAGEN / VISUAL
    ================================================== */
@@ -399,7 +377,6 @@ main {
 
     overflow: visible;
 }
-
 
 /* Resplandor más frío detrás de la imagen */
 
@@ -423,7 +400,6 @@ main {
         blur(18px);
 }
 
-
 /* Imagen integrada con el fondo */
 
 .hero-visual img {
@@ -444,8 +420,7 @@ main {
     saturate(0.65)
     brightness(0.82)
     contrast(1.08)
-    hue-rotate(-12deg); 
-
+    hue-rotate(-12deg);
 
     /* Fundido lateral y vertical */
 
@@ -469,7 +444,6 @@ main {
     -webkit-mask-composite:
         source-in;
 
-
     mask-image:
         linear-gradient(
             to right,
@@ -490,7 +464,6 @@ main {
     mask-composite:
         intersect;
 }
-
 
 /* ==================================================
    FLUJO DE APRENDIZAJE
@@ -519,7 +492,6 @@ main {
         12px;
 }
 
-
 .learning-flow > i {
     width: 1px;
     height: 32px;
@@ -527,7 +499,6 @@ main {
     background:
         #1c5368;
 }
-
 
 .flow-item {
     min-width: 0;
@@ -551,7 +522,6 @@ main {
         0.035em;
 }
 
-
 .flow-icon {
     color: var(--blue);
 
@@ -560,7 +530,6 @@ main {
     line-height: 1;
 }
 
-
 /* Acentos violetas */
 
 .flow-item:first-child span:last-child,
@@ -568,7 +537,6 @@ main {
 .flow-item.apply .flow-icon {
     color: var(--violet-light);
 }
-
 
 /* ==================================================
    TEXTO FINAL
@@ -605,7 +573,6 @@ main {
         0.055em;
 }
 
-
 /* ==================================================
    RESPONSIVE
    ================================================== */
@@ -616,13 +583,11 @@ main {
         gap: 17px;
     }
 
-
     .notes-hero {
         grid-template-columns:
             0.85fr
             1.15fr;
     }
-
 
     .learning-flow {
         padding-left: 35px;
@@ -630,7 +595,6 @@ main {
     }
 
 }
-
 
 @media (max-width: 850px) {
 
@@ -643,7 +607,6 @@ main {
         padding-bottom: 10px;
     }
 
-
     .main-nav {
         width: 100%;
 
@@ -654,7 +617,6 @@ main {
         padding-bottom: 2px;
     }
 
-
     .main-nav a {
         padding:
             10px 0
@@ -663,11 +625,9 @@ main {
         white-space: nowrap;
     }
 
-
     .main-nav a.active::after {
         bottom: 4px;
     }
-
 
     .notes-hero {
         grid-template-columns:
@@ -678,21 +638,17 @@ main {
         padding-top: 25px;
     }
 
-
     .hero-copy {
         padding-bottom: 15px;
     }
-
 
     .hero-copy h1 {
         margin-top: 30px;
     }
 
-
     .hero-visual {
         height: 430px;
     }
-
 
     .learning-flow {
         grid-template-columns:
@@ -704,13 +660,11 @@ main {
             38px 10px;
     }
 
-
     .learning-flow > i {
         display: none;
     }
 
 }
-
 
 @media (max-width: 560px) {
 
@@ -719,16 +673,13 @@ main {
             0 18px;
     }
 
-
     .hero-copy h1 {
         font-size: 2.65rem;
     }
 
-
     .hero-copy p {
         font-size: 0.92rem;
     }
-
 
     .notion-button {
         width: 100%;
@@ -738,11 +689,9 @@ main {
         font-size: 0.61rem;
     }
 
-
     .hero-visual {
         height: 310px;
     }
-
 
     .learning-flow {
         grid-template-columns:
@@ -752,13 +701,11 @@ main {
             34px 0;
     }
 
-
     .flow-item {
         justify-content: flex-start;
 
         padding-left: 25%;
     }
-
 
     .closing-line {
         width: 100%;

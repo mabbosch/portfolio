@@ -3,17 +3,18 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; frame-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-          content="Proyectos de Blue Team de Marta Bargués: monitorización, SIEM, análisis de malware y detección de amenazas.">
+        content="Proyectos de Blue Team de Marta Bargués: monitorización, SIEM, análisis de malware y detección de amenazas.">
 
     <title>Blue Team | Marta Bargués</title>
 
     <link rel="stylesheet" href="style-proyectos2.css">
     <link rel="stylesheet" href="style-blue-team.css">
 </head>
-
 
 <body>
 
@@ -54,10 +55,7 @@
 
     </header>
 
-
-
     <main>
-
 
         <!-- =================================================
              HERO
@@ -90,7 +88,6 @@
                     y el estudio del comportamiento del malware.
                 </p>
 
-
                 <div class="hero-tags">
 
                     <span>WAZUH</span>
@@ -106,8 +103,6 @@
 
         </section>
 
-
-
         <!-- =================================================
              PROYECTOS DESTACADOS
              ================================================= -->
@@ -115,7 +110,6 @@
         <section class="blue-projects">
 
             <div class="section-container">
-
 
                 <div class="section-heading">
 
@@ -138,10 +132,7 @@
 
                 </div>
 
-
-
                 <div class="projects-grid">
-
 
                     <!-- =====================================
                          PROYECTO 01
@@ -152,12 +143,9 @@
 
                         <div class="project-image">
 
-                            <img
-                                src="images/honeypot-lab.png"
-                                alt="Análisis de ataques contra un honeypot con Wazuh">
+                            <img src="images/honeypot-lab.png" alt="Análisis de ataques contra un honeypot con Wazuh">
 
                         </div>
-
 
                         <div class="project-content">
 
@@ -176,7 +164,6 @@
                                 estudio de eventos con Wazuh.
                             </p>
 
-
                             <div class="project-tags">
 
                                 <span>COWRIE</span>
@@ -186,19 +173,13 @@
 
                             </div>
 
-
-                            <a href="#"
-                               class="project-button">
-
-                                Ver proyecto →
-
+                            <a class="systems-card-link" href="proyecto.html?id=honeypot">
+                                Ver proyecto ↗
                             </a>
 
                         </div>
 
                     </article>
-
-
 
                     <!-- =====================================
                          PROYECTO 02
@@ -209,12 +190,9 @@
 
                         <div class="project-image">
 
-                            <img
-                                src="images/malware.png"
-                                alt="Proyecto de análisis comparativo de malware">
+                            <img src="images/malware.png" alt="Proyecto de análisis comparativo de malware">
 
                         </div>
-
 
                         <div class="project-content">
 
@@ -233,7 +211,6 @@
                                 su comportamiento y actividad.
                             </p>
 
-
                             <div class="project-tags">
 
                                 <span>MALWARE</span>
@@ -243,19 +220,13 @@
 
                             </div>
 
-
-                            <a href="#"
-                               class="project-button">
-
-                                Ver proyecto →
-
+                            <a class="systems-card-link" href="proyecto.html?id=malware">
+                                Ver proyecto ↗
                             </a>
 
                         </div>
 
                     </article>
-
-
 
                     <!-- =====================================
                          PROYECTO 03
@@ -266,12 +237,9 @@
 
                         <div class="project-image">
 
-                            <img
-                                src="images/blue-elk.png"
-                                alt="Laboratorio SIEM con Elastic Stack">
+                            <img src="images/blue-elk.png" alt="Laboratorio SIEM con Elastic Stack">
 
                         </div>
-
 
                         <div class="project-content">
 
@@ -282,11 +250,10 @@
                                 </span>
 
                                 <span class="project-status">
-                                        ● EN CURSO
+                                    ● EN CURSO
                                 </span>
 
                             </div>
-
 
                             <h3>
                                 Detección y análisis
@@ -299,7 +266,6 @@
                                 Elastic Stack y visualizaciones en Kibana.
                             </p>
 
-
                             <div class="project-tags">
 
                                 <span>ELASTICSEARCH</span>
@@ -308,7 +274,6 @@
 
                             </div>
 
-
                             <span class="project-button disabled">
                                 En desarrollo
                             </span>
@@ -316,15 +281,45 @@
                         </div>
 
                     </article>
+                    <!-- DECEPTION -->
+                    <article class="project-card">
 
+                        <div class="project-image">
+                            <img src="images/deception.png" alt="Señuelos web y detección con Wazuh" loading="lazy">
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-number">04</span>
+
+                            <h3>Deception en un honeypot web</h3>
+
+                            <p>
+                                Creación de señuelos web y reglas personalizadas
+                                de Wazuh para detectar interacciones y analizar
+                                el tráfico real recibido desde Internet.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>DECEPTION</span>
+                                <span>WAZUH</span>
+                                <span>NGINX</span>
+                                <span>FLASK</span>
+                            </div>
+
+                            <a href="proyecto.html?id=deception" class="project-button">
+                                Ver proyecto →
+                            </a>
+
+                        </div>
+
+                    </article>
 
                 </div>
 
             </div>
 
         </section>
-
-
 
         <!-- =================================================
              TECNOLOGÍAS Y ENTORNOS
@@ -333,7 +328,6 @@
         <section class="blue-stack">
 
             <div class="section-container">
-
 
                 <div class="section-heading">
 
@@ -356,10 +350,7 @@
 
                 </div>
 
-
-
                 <div class="tech-grid">
-
 
                     <!-- SIEM -->
 
@@ -376,8 +367,6 @@
 
                     </div>
 
-
-
                     <!-- MONITORIZACIÓN -->
 
                     <div class="tech-group">
@@ -392,8 +381,6 @@
                         </ul>
 
                     </div>
-
-
 
                     <!-- ANÁLISIS -->
 
@@ -410,8 +397,6 @@
 
                     </div>
 
-
-
                     <!-- SISTEMAS -->
 
                     <div class="tech-group">
@@ -427,10 +412,7 @@
 
                     </div>
 
-
                 </div>
-
-
 
                 <div class="stack-prompt">
 
@@ -442,15 +424,11 @@
 
                 </div>
 
-
             </div>
 
         </section>
 
-
     </main>
-
-
 
     <!-- =====================================================
          FOOTER
@@ -467,7 +445,6 @@
         </span>
 
     </footer>
-
 
 </body>
 

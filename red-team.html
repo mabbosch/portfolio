@@ -3,12 +3,14 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; frame-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Red Team | Marta Bargués</title>
 
-    <link rel="stylesheet" href="style-red-team.css">
     <link rel="stylesheet" href="style-proyectos2.css">
+    <link rel="stylesheet" href="style-red-team.css">
 </head>
 
 <body>
@@ -33,7 +35,6 @@
         </nav>
 
     </header>
-
 
     <main>
 
@@ -81,7 +82,6 @@
 
         </section>
 
-
         <!-- =================================================
              PROYECTOS DESTACADOS
              ================================================= -->
@@ -102,58 +102,19 @@
                     </div>
                 </div>
 
-
                 <div class="projects-grid">
-
-                    <!-- OLDPRESS -->
-
-                    <article class="project-card">
-
-                        <div class="project-image">
-                            <img src="images/OldPress.png"
-                                 alt="Proyecto OldPress">
-                        </div>
-
-                        <div class="project-content">
-
-                            <span class="project-number">01</span>
-
-                            <h3>OldPress</h3>
-
-                            <p>
-                                Máquina vulnerable creada desde cero para
-                                practicar enumeración, explotación de WordPress
-                                y escalada de privilegios.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>WORDPRESS</span>
-                                <span>LINUX</span>
-                                <span>PRIVESC</span>
-                                <span>CTF</span>
-                            </div>
-
-                            <a href="#" class="project-button">
-                                Ver proyecto →
-                            </a>
-
-                        </div>
-
-                    </article>
-
 
                     <!-- PHISHING -->
 
                     <article class="project-card">
 
                         <div class="project-image">
-                            <img src="images/phishing-lab.png"
-                                 alt="Laboratorio de phishing">
+                            <img src="images/phishing-lab.png" alt="Laboratorio de phishing">
                         </div>
 
                         <div class="project-content">
 
-                            <span class="project-number">02</span>
+                            <span class="project-number">01</span>
 
                             <h3>Laboratorio de Phishing</h3>
 
@@ -170,7 +131,42 @@
                                 <span>LINUX</span>
                             </div>
 
-                            <a href="#" class="project-button">
+                            <a href="proyecto.html?id=phishing" class="project-button">
+                                Ver proyecto →
+                            </a>
+
+                        </div>
+
+                    </article>
+                    <!-- AUDITORÍA DE VULNERABILIDADES -->
+                    <article class="project-card">
+
+                        <div class="project-image">
+                            <img src="images/auditoria-vulnerabilidades.png"
+                                alt="Auditoría de vulnerabilidades en servidores" loading="lazy">
+                        </div>
+
+                        <div class="project-content">
+
+                            <span class="project-number">02</span>
+
+                            <h3>Auditoría de vulnerabilidades</h3>
+
+                            <p>
+                                Auditoría de una infraestructura empresarial con
+                                reconocimiento de servicios, análisis de vulnerabilidades
+                                y validación con Metasploit. Informe anonimizado con
+                                evidencias y recomendaciones.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>NMAP</span>
+                                <span>NESSUS</span>
+                                <span>METASPLOIT</span>
+                                <span>VMWARE</span>
+                            </div>
+
+                            <a href="proyecto.html?id=auditoria" class="project-button">
                                 Ver proyecto →
                             </a>
 
@@ -178,14 +174,12 @@
 
                     </article>
 
-
                     <!-- AUDITORÍA WEB -->
 
                     <article class="project-card">
 
                         <div class="project-image">
-                            <img src="images/web-audit.png"
-                                 alt="Auditoría de seguridad web">
+                            <img src="images/web-audit.png" alt="Auditoría de seguridad web">
                         </div>
 
                         <div class="project-content">
@@ -208,7 +202,7 @@
                             </div>
 
                             <span class="project-status">
-                                        ● EN CURSO
+                                ● EN CURSO
                             </span>
 
                         </div>
@@ -221,56 +215,35 @@
 
         </section>
 
-
         <!-- =================================================
              WRITEUPS
              ================================================= -->
-        <section class="writeups">
-
-    <div class="section-container">
-
-        
-
-
-        <a href="writeups.html" class="writeups-banner">
-
-            <div class="writeups-banner-content">
-
-                <span class="writeups-label">
-                    ./writeups
-                </span>
-
-                <h3>
-                    MÁQUINAS · CTF · LABORATORIOS
-                </h3>
-
-                <p>
-                    Resolución de máquinas vulnerables en diferentes
-                    plataformas, desde la enumeración hasta la explotación
-                    y escalada de privilegios.
-                </p>
-
-                <div class="writeups-platforms">
-                    <span>TRYHACKME</span>
-                    <span>HACK THE BOX</span>
-                    <span>HACKERLABS</span>
-                    <span>DOCKERLABS</span>
-                    <span>VULNYX</span>
-                </div>
-
+        <section class="writeups" aria-label="Acceso a writeups">
+            <div class="section-container">
+                <a href="writeups.html" class="writeups-banner">
+                    <div class="writeups-banner-content">
+                        <span class="writeups-label">WRITEUPS</span>
+                        <h3>También resuelvo máquinas vulnerables<span class="writeups-dot">.</span></h3>
+                        <p>Resolución y documentación de máquinas vulnerables en entornos controlados como Hack The Box,
+                            DockerLabs, HackerLabs y otras plataformas, desde la enumeración hasta la explotación.</p>
+                        <span class="writeups-access">VER WRITEUPS <strong aria-hidden="true">→</strong></span>
+                    </div>
+                    <div class="writeups-terminal" aria-hidden="true">
+                        <div class="writeups-terminal-top"><span
+                                class="terminal-lights"><i></i><i></i><i></i></span><span>kali@lab:~</span></div>
+                        <div class="writeups-terminal-body">
+                            <div><b>$</b> nmap -sV target</div>
+                            <p>→ services discovered</p>
+                            <div><b>$</b> enum → exploit</div>
+                            <p>→ access obtained</p>
+                            <div><b>$</b> cat flag.txt</div>
+                            <p>flag{...}</p>
+                            <div><b>$</b> <span class="writeups-cursor">_</span></div>
+                        </div>
+                    </div>
+                </a>
             </div>
-
-            <div class="writeups-access">
-                <span>VER WRITEUPS</span>
-                <strong>→</strong>
-            </div>
-
-        </a>
-
-    </div>
-
-</section>
-       
+        </section>
 
         <!-- =================================================
              TECNOLOGÍAS
@@ -292,7 +265,6 @@
                     </div>
                 </div>
 
-
                 <div class="tech-grid">
 
                     <div class="tech-group">
@@ -306,7 +278,6 @@
                         </ul>
                     </div>
 
-
                     <div class="tech-group">
                         <h3>TÉCNICAS</h3>
                         <ul>
@@ -318,7 +289,6 @@
                         </ul>
                     </div>
 
-
                     <div class="tech-group">
                         <h3>ENTORNOS</h3>
                         <ul>
@@ -329,7 +299,6 @@
                             <li>CTF</li>
                         </ul>
                     </div>
-
 
                     <div class="tech-group">
                         <h3>HERRAMIENTAS</h3>
@@ -343,7 +312,6 @@
                     </div>
 
                 </div>
-
 
                 <div class="stack-prompt">
                     <span>marta@portfolio:~/projects/red-team$</span>

@@ -61,7 +61,6 @@ a {
     color: inherit;
 }
 
-
 /* =========================================================
    HEADER
    ========================================================= */
@@ -87,7 +86,6 @@ a {
 
     backdrop-filter: blur(14px);
 }
-
 
 /* Marca */
 
@@ -124,7 +122,6 @@ a {
 
     letter-spacing: 0.08em;
 }
-
 
 /* Navegación */
 
@@ -183,7 +180,6 @@ a {
     box-shadow: 0 0 10px rgba(57, 194, 228, 0.55);
 }
 
-
 /* =========================================================
    CONTENIDO GENERAL
    ========================================================= */
@@ -193,7 +189,6 @@ main {
 
     margin: auto;
 }
-
 
 /* =========================================================
    HERO
@@ -239,7 +234,6 @@ main {
     line-height: 1.75;
 }
 
-
 /* =========================================================
    TARJETAS PRINCIPALES
    ========================================================= */
@@ -253,7 +247,6 @@ main {
 
     margin: 10px 0 68px;
 }
-
 
 /* Tarjeta */
 
@@ -282,7 +275,6 @@ main {
         border-color 0.22s ease,
         box-shadow 0.22s ease;
 }
-
 
 /* Color superior */
 
@@ -318,7 +310,6 @@ main {
     box-shadow: 0 0 18px rgba(157, 130, 232, 0.55);
 }
 
-
 /* =========================================================
    IMÁGENES DE LAS TRES TARJETAS
    ========================================================= */
@@ -353,7 +344,6 @@ main {
         filter 0.35s ease;
 }
 
-
 /* Degradado entre imagen y tarjeta */
 
 .area-image::after {
@@ -373,7 +363,6 @@ main {
     pointer-events: none;
 }
 
-
 /* Tonos por categoría */
 
 .blue-team .area-image {
@@ -387,7 +376,6 @@ main {
 .systems .area-image {
     border-bottom-color: rgba(157, 130, 232, 0.28);
 }
-
 
 /* =========================================================
    CONTENIDO DE LAS TARJETAS
@@ -428,7 +416,6 @@ main {
     color: var(--purple);
 }
 
-
 /* Títulos */
 
 .area-content h2 {
@@ -451,7 +438,6 @@ main {
     color: #eee9ff;
 }
 
-
 /* Texto */
 
 .area-content p {
@@ -464,7 +450,6 @@ main {
     font-size: 0.8rem;
     line-height: 1.65;
 }
-
 
 /* =========================================================
    TAGS
@@ -489,7 +474,6 @@ main {
     font-weight: 500;
 }
 
-
 /* Blue */
 
 .blue-team .area-tags span {
@@ -497,7 +481,6 @@ main {
 
     border: 1px solid rgba(57, 194, 228, 0.35);
 }
-
 
 /* Red */
 
@@ -507,7 +490,6 @@ main {
     border: 1px solid rgba(223, 118, 85, 0.35);
 }
 
-
 /* Sistemas */
 
 .systems .area-tags span {
@@ -515,7 +497,6 @@ main {
 
     border: 1px solid rgba(157, 130, 232, 0.35);
 }
-
 
 /* =========================================================
    ENLACES DE LAS TARJETAS
@@ -545,7 +526,6 @@ main {
 
     transition: color 0.2s ease;
 }
-
 
 /*
    Este margen mantiene una separación entre
@@ -581,7 +561,6 @@ main {
 .area-content > a:hover span {
     transform: translateX(5px);
 }
-
 
 /* =========================================================
    HOVER
@@ -621,7 +600,6 @@ main {
             0 0 24px rgba(157, 130, 232, 0.05);
     }
 }
-
 
 /* =========================================================
    MINI PROJECTS / LABS
@@ -720,7 +698,6 @@ main {
     transform: translateX(4px);
 }
 
-
 /* =========================================================
    TERMINAL LABS
    ========================================================= */
@@ -808,7 +785,6 @@ main {
     opacity: 0.42;
 }
 
-
 /* =========================================================
    FOOTER
    ========================================================= */
@@ -863,7 +839,6 @@ footer a:hover {
     }
 }
 
-
 /* =========================================================
    TABLET
    ========================================================= */
@@ -893,7 +868,6 @@ footer a:hover {
         min-height: 0;
     }
 }
-
 
 /* =========================================================
    HEADER RESPONSIVE
@@ -928,7 +902,6 @@ footer a:hover {
         bottom: 4px;
     }
 }
-
 
 /* =========================================================
    MÓVIL
@@ -981,7 +954,6 @@ footer a:hover {
     }
 }
 
-
 /* =========================================================
    ACCESIBILIDAD
    ========================================================= */
@@ -993,3 +965,45 @@ footer a:hover {
         transition: none !important;
     }
 }
+/* Portada de cuatro áreas */
+:root { --green:#66cfa8; }
+.areas-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px; margin-bottom:64px; }
+.area-image { height:190px; min-height:190px; max-height:190px; }
+.area-content { padding:25px 28px; }
+.area-content p { min-height:3.5em; }
+.mini-labs::before { background:var(--green); box-shadow:0 0 18px #66cfa877; }
+.mini-labs .area-number, .mini-labs .area-content>a span { color:var(--green); }
+.mini-labs h2 { color:#e2fff3; }
+.mini-labs .area-tags span { color:#a2e5ca; border:1px solid #66cfa855; }
+.mini-labs:hover { border-color:#66cfa888; }
+.lab-visual { display:flex; align-items:center; justify-content:center; background:radial-gradient(circle at 50% 45%,#123a31,#06131d 65%); }
+.lab-visual pre { margin:0; padding:20px; color:#90e0bc; font:600 clamp(.75rem,1.5vw,1rem)/1.8 monospace; }
+.featured { margin:0 0 76px; }
+.featured-heading { margin:0 0 22px; }
+.featured-heading h2 { margin:10px 0; font-size:clamp(1.5rem,3vw,2.2rem); }
+.featured-heading p { color:var(--muted); font-size:.85rem; }
+.featured-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.featured-card { padding:24px; border:1px solid var(--border); border-radius:12px; background:#050d14; }
+.featured-card small { font:600 .66rem monospace; color:var(--cyan); }
+.featured-card h3 { font-size:1.06rem; line-height:1.4; margin:13px 0; }
+.featured-card p { color:var(--muted); font-size:.8rem; line-height:1.6; min-height:5em; }
+.featured-card a { display:inline-block; margin-top:12px; font:700 .7rem monospace; text-decoration:none; color:var(--cyan); }
+.featured-card a:hover { text-decoration:underline; }
+@media(max-width:900px) { .areas-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .featured-grid { grid-template-columns:1fr; } }
+@media(max-width:650px) { .areas-grid { grid-template-columns:1fr; } .area-image { height:155px; min-height:155px; max-height:155px; } }
+
+/* Anchura uniforme solo para la portada de Proyectos.
+   No altera las subpáginas que comparten esta hoja. */
+body:has(.projects-hero) main,
+body:has(.projects-hero) > footer {
+    width: min(1440px, 92%);
+}
+
+@media (max-width: 650px) {
+    body:has(.projects-hero) main,
+    body:has(.projects-hero) > footer {
+        width: calc(100% - 40px);
+    }
+}
+
+.accent-orange { color:var(--orange); }

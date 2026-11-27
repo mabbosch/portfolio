@@ -1,59 +1,85 @@
 /* =========================================================
-   RED TEAM
-   Estilos específicos de red-team.html
-   La base general procede de style-proyectos2.css
-   ========================================================= */
 
+   RED TEAM
+
+   Estilos específicos de red-team.html
+
+   La base general procede de style-proyectos2.css
+
+   \========================================================= */
 
 /* =========================================================
+
    HERO
-   ========================================================= */
+
+   \========================================================= */
 
 .red-hero {
+
     width: min(1180px, 88%);
+
     min-height: 360px;
+
     margin: 0 auto;
 
     position: relative;
 
     display: flex;
+
     align-items: center;
 
     overflow: hidden;
 
     background:
+
         linear-gradient(
+
             90deg,
+
             rgba(3, 11, 18, 0.98) 0%,
+
             rgba(3, 11, 18, 0.90) 35%,
+
             rgba(3, 11, 18, 0.45) 70%,
+
             rgba(3, 11, 18, 0.18) 100%
+
         ),
+
         url("images/red-team-hero.png");
 
     background-size: cover;
+
     background-position: center;
+
     background-repeat: no-repeat;
 
     border-bottom: 1px solid rgba(255, 65, 109, 0.35);
+
 }
 
-
 .hero-content {
+
     width: 100%;
+
     padding: 0 40px;
 
     position: relative;
+
     z-index: 2;
+
 }
 
-
 /* =========================================================
+
    MARCADOR HERO
-   ========================================================= */
+
+   \========================================================= */
 
 .section-marker {
+
     display: flex;
+
     align-items: center;
 
     gap: 12px;
@@ -61,82 +87,105 @@
     margin-bottom: 12px;
 
     font-family: "JetBrains Mono", monospace;
+
 }
 
 .section-marker span {
+
     color: #ff416d;
 
     font-size: 0.72rem;
+
     font-weight: 600;
+
 }
 
 .section-marker div {
+
     width: 80px;
+
     height: 1px;
 
     background: #ff416d;
+
 }
 
-
 .hero-label {
+
     margin-bottom: 6px;
 
     color: #ff416d;
 
     font-family: "JetBrains Mono", monospace;
+
     font-size: 0.72rem;
 
     letter-spacing: 0.08em;
+
 }
 
-
 /* =========================================================
+
    TEXTO HERO
-   ========================================================= */
+
+   \========================================================= */
 
 .red-hero h1 {
+
     margin: 0 0 14px;
 
     color: #f4f8fa;
 
     font-size: clamp(2.7rem, 5vw, 5rem);
+
     font-weight: 700;
 
     line-height: 1;
+
     letter-spacing: -0.045em;
+
 }
 
 .red-hero h1 span {
+
     color: #ff416d;
+
 }
 
-
 .hero-subtitle {
+
     margin-bottom: 10px;
 
     color: #dce8ed;
 
     font-size: 0.95rem;
+
     font-weight: 500;
+
 }
 
-
 .hero-description {
+
     max-width: 620px;
 
     color: #9bb0bb;
 
     font-size: 0.84rem;
+
     line-height: 1.7;
+
 }
 
-
 /* =========================================================
+
    TAGS HERO
-   ========================================================= */
+
+   \========================================================= */
 
 .hero-tags {
+
     display: flex;
+
     flex-wrap: wrap;
 
     gap: 7px;
@@ -144,9 +193,11 @@
     margin-top: 18px;
 
     font-family: "JetBrains Mono", monospace;
+
 }
 
 .hero-tags span {
+
     padding: 4px 8px;
 
     color: #ff86a2;
@@ -154,183 +205,231 @@
     background: rgba(255, 65, 109, 0.05);
 
     border: 1px solid rgba(255, 65, 109, 0.45);
+
     border-radius: 3px;
 
     font-size: 0.58rem;
+
     letter-spacing: 0.04em;
+
 }
 
-
 /* =========================================================
+
    CONTENEDORES
-   ========================================================= */
+
+   \========================================================= */
 
 .section-container {
-    width: min(1180px, 88%);
-    margin: 0 auto;
-}
 
+    width: min(1180px, 88%);
+
+    margin: 0 auto;
+
+}
 
 .red-projects,
+
 .writeups,
+
 .red-stack {
+
     padding: 55px 0;
+
 }
 
-
 /* =========================================================
+
    TÍTULOS DE SECCIÓN
-   ========================================================= */
+
+   \========================================================= */
 
 .section-heading {
+
     display: flex;
+
     align-items: flex-start;
 
     gap: 20px;
 
     margin-bottom: 30px;
+
 }
 
-
 .section-number {
+
     color: #ff416d;
 
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.72rem;
+
     font-weight: 600;
+
 }
 
-
 .section-heading h2 {
+
     margin: 0;
 
     color: #f4f8fa;
 
     font-size: 1.55rem;
+
     font-weight: 700;
 
     letter-spacing: -0.025em;
+
 }
 
 .section-heading h2 span {
+
     color: #ff416d;
+
 }
 
-
 .section-heading p {
+
     margin-top: 4px;
 
     color: #8297a3;
 
     font-size: 0.8rem;
-}
 
+}
 
 /* =========================================================
+
    PROYECTOS
-   ========================================================= */
+
+   \========================================================= */
 
 .red-projects {
+
     background: transparent;
+
 }
 
-
 .projects-grid {
+
     display: grid;
 
     grid-template-columns: repeat(3, 1fr);
 
     gap: 22px;
+
 }
 
-
 .project-card {
+
     overflow: hidden;
 
     display: flex;
+
     flex-direction: column;
 
     background: rgba(5, 14, 23, 0.90);
 
     border: 1px solid rgba(255, 65, 109, 0.28);
+
     border-radius: 6px;
 
     transition:
+
         transform 0.25s ease,
+
         border-color 0.25s ease,
+
         box-shadow 0.25s ease;
+
 }
 
-
 .project-card:hover {
+
     transform: translateY(-4px);
 
     border-color: rgba(255, 65, 109, 0.75);
 
     box-shadow:
+
         0 12px 35px rgba(0, 0, 0, 0.18);
+
 }
 
-
 /* =========================================================
+
    IMAGEN PROYECTO
-   ========================================================= */
+
+   \========================================================= */
 
 .project-image {
+
     height: 145px;
 
     overflow: hidden;
 
     border-bottom: 1px solid rgba(255, 65, 109, 0.18);
+
 }
 
 .project-image img {
+
     display: block;
 
     width: 100%;
+
     height: 100%;
 
     object-fit: cover;
+
 }
 
-
 /* =========================================================
+
    CONTENIDO PROYECTO
-   ========================================================= */
+
+   \========================================================= */
 
 .project-content {
+
     display: flex;
+
     flex-direction: column;
+
     flex: 1;
 
     padding: 18px;
+
 }
 
-
 .project-number {
+
     color: #ff416d;
 
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.68rem;
+
     font-weight: 600;
+
 }
 
-
 .project-content h3 {
+
     margin: 5px 0 8px;
 
     color: #f3f7f9;
 
     font-size: 1rem;
+
     font-weight: 650;
 
     line-height: 1.35;
+
 }
 
-
 .project-content p {
+
     min-height: 72px;
 
     margin: 0;
@@ -338,16 +437,21 @@
     color: #91a6b1;
 
     font-size: 0.76rem;
+
     line-height: 1.65;
+
 }
 
-
 /* =========================================================
+
    TAGS PROYECTOS
-   ========================================================= */
+
+   \========================================================= */
 
 .project-tags {
+
     display: flex;
+
     flex-wrap: wrap;
 
     gap: 6px;
@@ -355,9 +459,11 @@
     margin: 15px 0;
 
     font-family: "JetBrains Mono", monospace;
+
 }
 
 .project-tags span {
+
     padding: 4px 7px;
 
     color: #ff86a2;
@@ -365,17 +471,21 @@
     background: rgba(255, 65, 109, 0.04);
 
     border: 1px solid rgba(255, 65, 109, 0.35);
+
     border-radius: 3px;
 
     font-size: 0.55rem;
+
 }
 
-
 /* =========================================================
+
    BOTONES PROYECTOS
-   ========================================================= */
+
+   \========================================================= */
 
 .project-button {
+
     display: inline-block;
 
     width: fit-content;
@@ -389,39 +499,51 @@
     background: transparent;
 
     border: 1px solid rgba(255, 65, 109, 0.7);
+
     border-radius: 3px;
 
     font-family: "JetBrains Mono", monospace;
+
     font-size: 0.65rem;
 
     transition:
+
         color 0.2s ease,
-        background 0.2s ease,
+
+background 0.2s ease,
+
         border-color 0.2s ease;
+
 }
 
-
 .project-button:hover {
+
     color: #ffffff;
 
     background: rgba(255, 65, 109, 0.10);
 
     border-color: #ff416d;
-}
 
+}
 
 /* =========================================================
+
    WRITEUPS
-   ========================================================= */
+
+   \========================================================= */
 
 .writeups {
+
     background: transparent;
+
 }
 
-
 .writeups-banner {
+
     display: flex;
+
     align-items: center;
+
     justify-content: space-between;
 
     gap: 40px;
@@ -429,60 +551,77 @@
     padding: 28px 32px;
 
     background:
+
         linear-gradient(
+
             110deg,
+
             rgba(10, 18, 28, 0.94),
+
             rgba(14, 8, 20, 0.92)
+
         );
 
     border: 1px solid rgba(255, 65, 109, 0.28);
+
     border-radius: 6px;
 
     transition:
+
         transform 0.2s ease,
+
         border-color 0.2s ease,
+
         box-shadow 0.2s ease;
+
 }
 
-
 .writeups-banner:hover {
+
     transform: translateY(-3px);
 
     border-color: rgba(255, 65, 109, 0.75);
 
     box-shadow:
-        0 12px 35px rgba(0, 0, 0, 0.18);
-}
 
+        0 12px 35px rgba(0, 0, 0, 0.18);
+
+}
 
 .writeups-banner-content {
+
     max-width: 800px;
+
 }
 
-
 .writeups-label {
+
     color: #ff416d;
 
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.62rem;
+
     letter-spacing: 0.06em;
+
 }
 
-
 .writeups-banner h3 {
+
     margin: 6px 0 8px;
 
     color: #f3f7f9;
 
     font-size: 1rem;
+
     font-weight: 650;
 
     letter-spacing: -0.015em;
+
 }
 
-
 .writeups-banner p {
+
     max-width: 720px;
 
     margin: 0;
@@ -490,14 +629,17 @@
     color: #91a6b1;
 
     font-size: 0.76rem;
-    line-height: 1.65;
-}
 
+    line-height: 1.65;
+
+}
 
 /* Plataformas */
 
 .writeups-platforms {
+
     display: flex;
+
     flex-wrap: wrap;
 
     gap: 6px;
@@ -505,25 +647,29 @@
     margin-top: 17px;
 
     font-family: "JetBrains Mono", monospace;
+
 }
 
-
 .writeups-platforms span {
+
     padding: 4px 7px;
 
     color: #ff86a2;
 
     border: 1px solid rgba(255, 65, 109, 0.35);
+
     border-radius: 3px;
 
     font-size: 0.55rem;
-}
 
+}
 
 /* Acceso */
 
 .writeups-access {
+
     display: flex;
+
     align-items: center;
 
     gap: 18px;
@@ -535,46 +681,53 @@
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.65rem;
+
 }
 
-
 .writeups-access strong {
+
     color: #48e9ff;
 
     font-size: 1.4rem;
 
     transition: transform 0.2s ease;
-}
 
+}
 
 .writeups-banner:hover .writeups-access strong {
+
     transform: translateX(6px);
+
 }
 
-
 /* =========================================================
+
    TECNOLOGÍAS
-   ========================================================= */
+
+   \========================================================= */
 
 .red-stack {
+
     position: relative;
 
     background: transparent;
 
     border-top: 1px solid rgba(255, 65, 109, 0.16);
+
 }
 
-
 .tech-grid {
+
     display: grid;
 
     grid-template-columns: repeat(4, 1fr);
 
     gap: 55px;
+
 }
 
-
 .tech-group h3 {
+
     margin: 0 0 10px;
 
     padding-bottom: 7px;
@@ -586,43 +739,51 @@
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.76rem;
+
     font-weight: 600;
 
     letter-spacing: 0.04em;
+
 }
 
-
 .tech-group ul {
+
     margin: 0;
+
     padding: 0;
 
     list-style: none;
+
 }
 
-
 .tech-group li {
+
     margin: 5px 0;
 
     color: #9fb0b9;
 
     font-size: 0.74rem;
+
 }
 
-
 .tech-group li::before {
+
     content: "> ";
 
     color: #48e9ff;
 
     font-family: "JetBrains Mono", monospace;
+
 }
 
-
 /* =========================================================
+
    TERMINAL
-   ========================================================= */
+
+   \========================================================= */
 
 .stack-prompt {
+
     margin-top: 40px;
 
     padding-top: 18px;
@@ -634,13 +795,15 @@
     font-family: "JetBrains Mono", monospace;
 
     font-size: 0.7rem;
+
 }
 
-
 .terminal-cursor {
+
     display: inline-block;
 
     width: 7px;
+
     height: 13px;
 
     margin-left: 5px;
@@ -650,99 +813,297 @@
     background: #48e9ff;
 
     animation: red-cursor 1s steps(1) infinite;
-}
 
+}
 
 @keyframes red-cursor {
 
     50% {
+
         opacity: 0;
+
     }
 
 }
 
-
 /* =========================================================
+
    RESPONSIVE
-   ========================================================= */
+
+   \========================================================= */
 
 @media (max-width: 900px) {
 
     .red-hero {
+
         min-height: 360px;
 
         background-position: 65% center;
-    }
 
+    }
 
     .projects-grid {
-        grid-template-columns: 1fr;
-    }
 
+        grid-template-columns: 1fr;
+
+    }
 
     .writeups-banner {
+
         align-items: flex-start;
+
         flex-direction: column;
+
     }
 
-
     .tech-grid {
+
         grid-template-columns: repeat(2, 1fr);
 
         gap: 35px;
+
     }
 
 }
-
 
 @media (max-width: 560px) {
 
     .red-hero {
-        width: 92%;
-    }
 
+        width: 92%;
+
+    }
 
     .hero-content {
-        padding: 35px 20px;
-    }
 
+        padding: 35px 20px;
+
+    }
 
     .red-hero h1 {
-        font-size: 2.6rem;
-    }
 
+        font-size: 2.6rem;
+
+    }
 
     .hero-subtitle {
+
         font-size: 0.82rem;
+
     }
 
-
     .tech-grid {
+
         grid-template-columns: 1fr;
+
     }
 
 }
+
 .project-status {
+
     color: #ff4d5f;
 
     font-family: "JetBrains Mono", monospace;
+
     font-size: 0.56rem;
+
     font-weight: 600;
 
     letter-spacing: 0.05em;
 
     animation: status-blink 1.4s ease-in-out infinite;
+
 }
 
 @keyframes status-blink {
+
     0%,
+
     100% {
+
         opacity: 1;
+
         text-shadow: 0 0 7px rgba(255, 77, 95, 0.55);
+
     }
 
     50% {
+
         opacity: 0.35;
+
         text-shadow: none;
+
     }
+
 }
+
+/* AJUSTES: anchura coherente, rojo carmesí y writeups */
+
+.red-hero, .red-projects .section-container,
+
+.writeups .section-container, .red-stack .section-container {
+
+    width: 100%; max-width: none;
+
+}
+
+.red-hero { min-height: 360px; border-bottom-color: rgba(201,75,91,.35); }
+
+.red-projects, .red-stack { padding: 48px 0; }
+
+.writeups { padding: 12px 0 44px; }
+
+.red-hero h1 span, .section-marker span, .hero-label,
+
+.section-number, .section-heading h2 span, .project-number,
+
+.writeups-label, .stack-prompt { color: #c94b5b; }
+
+.section-marker div { background: #c94b5b; }
+
+.hero-tags span, .project-tags span, .writeups-platforms span {
+
+    color: #d78a94; border-color: rgba(201,75,91,.28);
+
+    background: rgba(201,75,91,.025);
+
+}
+
+.project-card, .writeups-banner { border-color: rgba(201,75,91,.22); }
+
+.project-image { border-bottom-color: rgba(201,75,91,.17); }
+
+.project-button, .writeups-access { color: #d78a94; }
+
+.project-button { border-color: rgba(201,75,91,.48); }
+
+.project-card:hover, .writeups-banner:hover { border-color: rgba(201,75,91,.55); }
+
+.project-button:hover { background: rgba(201,75,91,.08); border-color: #c94b5b; }
+
+.tech-group h3 { color: #d78a94; border-bottom-color: rgba(201,75,91,.3); }
+
+.red-stack, .stack-prompt { border-top-color: rgba(201,75,91,.14); }
+
+/* Toda la tarjeta es un enlace, sin subrayados en los textos */
+
+.writeups-banner, .writeups-banner:hover, .writeups-banner:focus-visible,
+
+.writeups-banner * { text-decoration: none; }
+
+.writeups-banner {
+
+    background: linear-gradient(110deg, rgba(6,16,25,.98), rgba(12,14,23,.96));
+
+    border-radius: 10px; padding: 27px 30px; gap: 24px;
+
+}
+
+.writeups-banner h3 { font-size: 1.12rem; margin: 9px 0; }
+
+.writeups-access { padding: 10px 14px; border: 1px solid rgba(201,75,91,.4); border-radius: 5px; }
+
+.writeups-access strong { color: #c94b5b; }
+
+.writeups-banner:focus-visible { outline: 2px solid #d78a94; outline-offset: 4px; }
+
+@media (max-width:560px) { .red-hero { width:100%; } .writeups-banner { padding:22px; } }
+
+/* CONTENEDOR: misma anchura y alineación que writeups.html */
+
+body > main {
+
+    width: 100%;
+
+    max-width: 1440px;
+
+    margin-inline: auto;
+
+    padding-inline: 28px;
+
+}
+
+@media (max-width: 560px) {
+
+    body > main { padding-inline: 18px; }
+
+}
+
+/* =========================================================
+   CABECERA INTEGRADA · misma composición que Formación
+   ========================================================= */
+body > main { width:100%; max-width:1440px; margin-inline:auto; padding-inline:28px; }
+.red-hero {
+  width:100%; max-width:none; min-height:490px;
+  display:grid; grid-template-columns:minmax(0, 1fr) minmax(0, 1.05fr);
+  align-items:center; overflow:visible; position:relative;
+  margin:0; padding:65px 0 52px;
+  background:none !important; border-bottom:1px solid rgba(72,233,255,.16);
+}
+.red-hero::before {
+  content:""; position:absolute; z-index:0; pointer-events:none;
+  top:8%; bottom:8%; left:45%; right:0;
+  background-image:linear-gradient(90deg,#06111b 0%,rgba(6,17,27,.08) 36%,rgba(6,17,27,.06) 72%,#06111b 100%),
+    linear-gradient(0deg,#06111b 0%,transparent 25%,transparent 72%,#06111b 100%),
+    url("images/red-team-hero.png");
+  background-size:cover; background-position:center;
+  opacity:.95;
+  -webkit-mask-image:radial-gradient(ellipse 80% 75% at 60% 50%,#000 48%,transparent 100%);
+  mask-image:radial-gradient(ellipse 80% 75% at 60% 50%,#000 48%,transparent 100%);
+}
+.red-hero .hero-overlay { display:none; }
+.red-hero .hero-content { grid-column:1; padding:0; max-width:630px; z-index:1; }
+.red-hero h1 { font-size:clamp(3.1rem,5.5vw,5.5rem); line-height:1.05; }
+.red-hero h1 span { color:#c94b5b; }
+.red-hero .hero-description { max-width:560px; }
+.red-hero .hero-label, .red-hero .section-marker span { color:#48d9ed; }
+.red-hero .section-marker div { background:#48d9ed; }
+.red-hero .hero-tags span { color:#8dcbd6; border-color:rgba(72,217,237,.3); background:rgba(72,217,237,.025); }
+.red-projects .section-container, .writeups .section-container, .red-stack .section-container { width:100%; max-width:none; }
+.red-projects { padding-top:50px; }
+@media(max-width:900px) {
+ .red-hero { min-height:440px; grid-template-columns:1fr; }
+ .red-hero::before { left:25%; opacity:.42; }
+ .red-hero .hero-content { max-width:640px; }
+}
+@media(max-width:560px) {
+ body > main { padding-inline:18px; }
+ .red-hero { padding:58px 0 35px; min-height:430px; }
+ .red-hero::before { left:0; opacity:.23; }
+ .red-hero h1 { font-size:clamp(2.7rem,11vw,4rem); }
+}
+
+/* WRITEUPS — tarjeta destacada de dos columnas, estilo común */
+.writeups { padding:26px 0 55px; }
+.writeups .writeups-banner {
+ display:grid; grid-template-columns:minmax(0,1.35fr) minmax(290px,1fr);
+ align-items:center; gap:clamp(26px,5vw,72px);
+ padding:clamp(28px,3vw,46px); min-height:280px;
+ border:1px solid rgba(72,217,237,.24); border-radius:12px;
+ background:rgba(4,13,21,.72); color:inherit;
+ text-decoration:none; transition:border-color .2s ease,transform .2s ease;
+}
+.writeups .writeups-banner:hover { border-color:rgba(72,217,237,.58); transform:translateY(-2px); }
+.writeups .writeups-banner:focus-visible { outline:2px solid #48d9ed; outline-offset:4px; }
+.writeups .writeups-banner-content { max-width:670px; }
+.writeups .writeups-label { display:block; color:#48d9ed; font-size:.68rem; font-weight:700; letter-spacing:.14em; }
+.writeups .writeups-banner h3 { margin:12px 0 12px; font-size:clamp(1.4rem,2.2vw,2rem); line-height:1.2; letter-spacing:-.025em; }
+.writeups .writeups-dot { color:#c94b5b; }
+.writeups .writeups-banner p { max-width:580px; font-size:.84rem; line-height:1.75; }
+.writeups .writeups-access { display:inline-flex; margin-top:20px; padding:0; border:0; color:#91cbd5; gap:12px; font-size:.7rem; letter-spacing:.07em; }
+.writeups .writeups-access strong { color:#c94b5b; font-size:1rem; }
+.writeups .writeups-terminal { overflow:hidden; min-height:220px; border:1px solid rgba(72,217,237,.28); border-radius:9px; background:#020b12; font: .72rem/1.55 "JetBrains Mono",monospace; }
+.writeups .writeups-terminal-top { display:flex; align-items:center; gap:12px; padding:10px 13px; border-bottom:1px solid rgba(72,217,237,.19); color:#597b88; font-size:.64rem; }
+.writeups .terminal-lights { display:flex; gap:5px; }
+.writeups .terminal-lights i { width:7px; height:7px; border:1px solid #406a79; border-radius:50%; }
+.writeups .writeups-terminal-body { padding:15px 18px; color:#8eb9c9; }
+.writeups .writeups-terminal-body div { margin:0; }
+.writeups .writeups-terminal-body b { color:#48d9ed; font-weight:600; }
+.writeups .writeups-terminal-body p { margin:0 0 12px; color:#61899a; font-size:inherit; line-height:inherit; }
+.writeups .writeups-cursor { color:#48d9ed; }
+@media(max-width:800px) {
+ .writeups .writeups-banner { grid-template-columns:1fr; }
+ .writeups .writeups-terminal { min-height:0; }
+}
+@media(max-width:560px) { .writeups .writeups-banner { padding:24px; } }

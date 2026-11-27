@@ -3,6 +3,8 @@
 
 <head>
     <meta charset="utf-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; img-src 'self' data:; font-src 'self' https://fonts.gstatic.com; frame-src 'self'; object-src 'none'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta name="viewport" content="width=device-width, initial-scale=1">
 
     <title>Mini Projects & Labs | Marta Bargués</title>
@@ -22,14 +24,13 @@
 
     <nav class="main-nav">
         <a href="index.html">INICIO</a>
-        <a href="proyectos.html" class="active">PROYECTOS</a>
+        <a href="proyectos2.html" class="active">PROYECTOS</a>
         <a href="formacion.html">FORMACIÓN</a>
         <a href="apuntes.html">APUNTES</a>
         <a href="contacto.html">CONTACTO</a>
     </nav>
 
 </header>
-
 
 <main>
 
@@ -52,7 +53,7 @@
         </p>
 
         <div class="labs-stats">
-            <span><strong>04</strong> LABS</span>
+            <span><strong>06</strong> LABS</span>
             <span>NETWORKING</span>
             <span>SYSTEMS</span>
             <span>SECURITY</span>
@@ -60,11 +61,9 @@
 
     </section>
 
-
     <!-- LABORATORIOS -->
 
     <section class="labs-grid">
-
 
         <!-- LAB 01 -->
 
@@ -130,7 +129,7 @@
             <a class="lab-link"
                href="proyectos/dhcp-relay.pdf"
                target="_blank"
-               rel="noopener">
+               rel="noopener noreferrer">
 
                 Ver documentación
                 <span>&rarr;</span>
@@ -138,7 +137,6 @@
             </a>
 
         </article>
-
 
         <!-- LAB 02 -->
 
@@ -205,7 +203,7 @@
             <a class="lab-link"
                href="https://github.com/mabbosch/Acceso-remoto-y-transferencia-entre-dos-Ubuntu"
                target="_blank"
-               rel="noopener">
+               rel="noopener noreferrer">
 
                 Ver documentación en GitHub
                 <span>&rarr;</span>
@@ -269,7 +267,7 @@
     <a class="lab-link"
        href="proyectos/servicios.pdf"
        target="_blank"
-       rel="noopener">
+       rel="noopener noreferrer">
 
         Ver documentación
         <span>&rarr;</span>
@@ -321,25 +319,149 @@
   <a class="lab-link"
      href="proyectos/vlans-router-on-a-stick.pdf"
      target="_blank"
-     rel="noopener">
+     rel="noopener noreferrer">
     Ver documentación
     <span>&rarr;</span>
   </a>
 </article>
+    <!-- LAB 05 -->
+
+<article class="lab-card">
+
+    <div class="lab-top">
+        <span class="lab-number">LAB_05</span>
+        <span class="lab-status">COMPLETADO</span>
+    </div>
+
+    <div class="lab-body">
+
+        <span class="lab-category">SECURITY · NETWORKING</span>
+
+        <h2>Firewall Linux con UFW, iptables y NAT</h2>
+
+        <p>
+            Configuración de un firewall en Ubuntu Server para controlar
+            el tráfico de red y proporcionar acceso a Internet a una red
+            interna mediante enrutamiento IPv4 y NAT.
+        </p>
+
+        <div class="lab-details">
+
+            <div>
+                <span>OBJETIVO</span>
+                <p>
+                    Configurar reglas de filtrado, habilitar el reenvío
+                    de paquetes y comprobar el funcionamiento de NAT
+                    mediante pruebas de conectividad.
+                </p>
+            </div>
+
+            <div>
+                <span>ENTORNO</span>
+                <p>
+                    Ubuntu Server · Ubuntu Desktop · VirtualBox
+                </p>
+            </div>
+
+        </div>
+
+        <div class="tags">
+            <span>Linux</span>
+            <span>UFW</span>
+            <span>iptables</span>
+            <span>NAT</span>
+            <span>IPv4</span>
+            <span>Firewall</span>
+        </div>
+
+    </div>
+    <a class="lab-link"
+       href="https://github.com/mabbosch/ubuntu-firewall-ufw-iptables"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Ver laboratorio en GitHub
+        <span>&rarr;</span>
+
+    </a>
+
+</article>
+
+    <!-- LAB 06 -->
+
+<article class="lab-card">
+
+    <div class="lab-top">
+        <span class="lab-number">LAB_06</span>
+        <span class="lab-status">COMPLETADO</span>
+    </div>
+
+    <div class="lab-body">
+
+        <span class="lab-category">SYSTEMS · SECURITY</span>
+
+        <h2>Administración de un dominio con Active Directory</h2>
+
+        <p>
+            Despliegue y administración de un dominio corporativo
+            con Windows Server 2022, organizando usuarios, grupos
+            y recursos compartidos mediante Active Directory.
+        </p>
+
+        <div class="lab-details">
+
+            <div>
+                <span>OBJETIVO</span>
+                <p>
+                    Centralizar la gestión de identidades, configurar
+                    permisos de acceso y aplicar directivas de grupo
+                    para administrar los equipos y usuarios del dominio.
+                </p>
+            </div>
+
+            <div>
+                <span>ENTORNO</span>
+                <p>
+                    Windows Server 2022 · Windows 10 · VirtualBox
+                </p>
+            </div>
+
+        </div>
+
+        <div class="tags">
+            <span>Windows Server</span>
+            <span>Active Directory</span>
+            <span>DNS</span>
+            <span>GPO</span>
+            <span>PowerShell</span>
+            <span>NTFS</span>
+        </div>
+
+    </div>
+
+    <a class="lab-link"
+       href="https://github.com/mabbosch/active-directory-windows-server"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        Ver laboratorio en GitHub
+        <span>&rarr;</span>
+
+    </a>
+
+</article>
+
     </section>
-
-
 
     <!-- VOLVER -->
 
     <div class="back-projects">
-        <a href="proyectos.html">
+        <a href="proyectos2.html">
             &larr; Volver a proyectos
         </a>
     </div>
 
 </main>
-
 
 <footer>
 

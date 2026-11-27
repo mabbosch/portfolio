@@ -139,7 +139,7 @@ a {
    ========================================================= */
 
 main {
-    max-width: 1180px;
+    max-width: 1440px;
     margin: auto;
     padding: 0 32px;
 }
@@ -859,7 +859,7 @@ section:not(.hero) {
    ========================================================= */
 
 footer {
-    max-width: 1180px;
+    max-width: 1440px;
 
     margin: auto;
 
@@ -1047,7 +1047,6 @@ footer {
     }
 }
 
-
 /\* Terminal typing animation \*/
 
 .typed-command{color:#e7f2fb}
@@ -1063,8 +1062,6 @@ footer {
 @keyframes terminalBlink{0%,48%{opacity:1}49%,100%{opacity:0}}
 
 @media(prefers-reduced-motion:reduce){.terminal-reveal{animation:none}.terminal-cursor{animation:none}}
-
-
 
 /\* More visual rhythm below the hero \*/
 
@@ -1083,8 +1080,6 @@ footer {
 .attack-card .target{border-color:rgba(217,106,79,.75);color:var(--warm-soft);box-shadow:0 0 18px rgba(217,106,79,.08)}
 
 .attack-card .wazuh{border-color:rgba(94,230,176,.65);color:var(--green)}
-
-
 
 .project-stack{grid-template-rows:1fr 1fr}
 
@@ -1130,8 +1125,6 @@ footer {
 
 .writeup-card:hover .console-visual i.warm{width:88%;transition:width .5s ease}
 
-
-
 .areas-section{position:relative;background:linear-gradient(90deg,rgba(12,23,40,.34),rgba(12,23,40,.7),rgba(12,23,40,.34));margin-left:-32px;margin-right:-32px;padding-left:32px!important;padding-right:32px!important}
 
 .areas>div{position:relative;padding:16px 18px 14px;border-left:0;border-top:2px solid #2b7898;background:rgba(11,22,38,.42);border-radius:0 0 9px 9px;transition:.2s}
@@ -1143,8 +1136,6 @@ footer {
 .areas>div:nth-child(1):before{content:"[ SEC ]"}.areas>div:nth-child(2):before{content:">\_ SYS";color:#9db5d0}.areas>div:nth-child(3):before{content:"< / > NET";color:#79b9aa}.areas>div:nth-child(4):before{content:"☁ CLOUD";color:var(--warm-soft)}
 
 .areas>div:hover{transform:translateY(-3px);background:rgba(16,29,48,.72)}
-
-
 
 .formation-section{position:relative}
 
@@ -1158,8 +1149,6 @@ footer {
 
 .contact-strip:after{content:"MB\_";position:absolute;right:140px;bottom:-35px;font:800 7rem monospace;color:rgba(37,200,244,.025);pointer-events:none}
 
-
-
 @keyframes radarSweep{to{transform:rotate(360deg)}}
 
 @media(prefers-reduced-motion:reduce){.radar-sweep{animation:none}}
@@ -1167,10 +1156,6 @@ footer {
 @media(max-width:900px){.mini-project,.mini-project.writeup-card{grid-template-columns:38% 62%}.writeup-card{grid-template-columns:62% 38%!important}}
 
 @media(max-width:600px){.areas-section{margin-left:-20px;margin-right:-20px;padding-left:20px!important;padding-right:20px!important}.mini-project,.mini-project.writeup-card{grid-template-columns:1fr!important}.mini-visual{min-height:150px;border-right:0;border-bottom:1px solid var(--border)}.writeup-card .mini-visual{order:-1;border-left:0;border-bottom:1px solid var(--border)}.contact-strip:after{right:-30px}}
-
-
-
-
 
 /\* Project cards v2 — deeper contrast, inspired by the hero \*/
 
@@ -1220,8 +1205,6 @@ footer {
 
 .console-command{display:block;margin-top:18px;color:#6fa6c4;font-size:.58rem;line-height:1.5}
 
-
-
 /\* Phishing lab visual \*/
 
 .phishing-visual{background:radial-gradient(circle at 38% 45%,rgba(217,106,79,.10),transparent 34%),radial-gradient(circle at 72% 50%,rgba(37,200,244,.10),transparent 32%),#030911}
@@ -1255,8 +1238,6 @@ footer {
 @media(max-width:1000px){.project-grid-v2{grid-template-columns:1fr 1fr}.project-card-v2:first-child{grid-column:1/-1}.project-card-v2:first-child{display:grid;grid-template-columns:1fr 1fr}.project-card-v2:first-child .project-visual-v2{height:auto;min-height:245px;border-bottom:0;border-right:1px solid rgba(37,200,244,.13)}}
 
 @media(max-width:700px){.project-grid-v2{grid-template-columns:1fr}.project-card-v2:first-child{grid-column:auto;display:flex}.project-card-v2:first-child .project-visual-v2{height:200px;min-height:0;border-right:0;border-bottom:1px solid rgba(37,200,244,.13)}.project-visual-v2,.project-card-v2 .honeypot-visual,.project-card-v2 .console-visual{height:190px;min-height:190px}}
-
-
 
 /\* Formation journey — rising learning path \*/
 
@@ -1318,10 +1299,6 @@ footer {
 
 @media(max-width:800px){.learning-path{height:auto;padding:30px 24px 38px}.learning-line{display:none}.learning-path:before{background-size:36px 36px}.milestone{position:relative!important;left:auto!important;right:auto!important;top:auto!important;width:auto;padding:0 0 28px 32px;border-left:1px solid #24475d}.milestone:last-of-type{padding-bottom:8px}.milestone-dot,.m1 .milestone-dot,.m2 .milestone-dot,.m3 .milestone-dot,.m4 .milestone-dot,.m5 .milestone-dot{left:-7px;top:2px}.path-future{position:relative;right:auto;top:auto;margin:8px 0 0 31px}.learning-path:after{right:18px;left:auto}}
 
-
-
-
-
 /\* Project illustrations — final image treatment \*/
 
 .project-card-v2{overflow:hidden}
@@ -1337,10 +1314,6 @@ footer {
 .project-copy-v2{position:relative}
 
 @media (prefers-reduced-motion:reduce){.project-image{transition:none}.project-card-v2:hover .project-image{transform:none}}
-
-
-
-
 
 /\* Contacto v2 — cierre visual del portfolio \*/
 
@@ -1405,8 +1378,6 @@ footer {
 .contact-copy p{max-width:590px;color:var(--muted);font-size:.9rem;line-height:1.65}
 
 .contact-copy .btn{margin-top:24px}
-
-
 
 .contact-terminal{
 
@@ -1552,10 +1523,6 @@ footer {
 
 }
 
-
-
-
-
 /\* Enlaces de continuación — Áreas y Formación \*/
 
 .section-more{
@@ -1612,10 +1579,6 @@ footer {
 
 }
 
-
-
-
-
 /\* Fondo v3 — degradados suaves, sin cuadrícula ni puntos \*/
 
 html{
@@ -1650,8 +1613,6 @@ section[id]{
 
 }
 
-
-
 /\* Navegación interna \*/
 
 nav a{
@@ -1676,10 +1637,6 @@ nav a:focus-visible{
 
 }
 
-
-
-
-
 /\* Eliminar definitivamente la cuadrícula global del fondo \*/
 
 body::before{
@@ -1696,4 +1653,26 @@ body::before {
     content: none !important;
     display: none !important;
     background: none !important;
+}
+/* Identidad de cabecera compartida con las páginas interiores */
+.topbar .brand {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    font-family: inherit;
+    line-height: 1.2;
+}
+.topbar .brand strong {
+    color: var(--text);
+    font-size: .78rem;
+    letter-spacing: .075em;
+}
+.topbar .brand span {
+    color: var(--muted);
+    font: 400 .58rem/1.35 monospace;
+    letter-spacing: .065em;
+}
+/* Evitar que la terminal salga del contenedor al ampliar el hero */
+@media (min-width: 901px) {
+    .hero-visual { min-width: 0; }
 }

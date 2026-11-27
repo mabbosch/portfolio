@@ -1,0 +1,17 @@
+# Archivos locales y copias de trabajo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.bak
+*.tmp
+*~
+__pycache__/
+node_modules/

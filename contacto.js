@@ -1,7 +1,6 @@
+"use strict";
 const emailText = document.getElementById("emailText");
 const copyButton = document.getElementById("copyEmail");
-const form = document.getElementById("contactForm");
-const note = document.getElementById("formNote");
 
 
 // COPIAR EMAIL
@@ -29,21 +28,3 @@ copyButton.addEventListener("click", async () => {
 });
 
 
-// FORMULARIO
-form.addEventListener("submit", (event) => {
-
-    /*
-     * Mientras no hayamos configurado Formspree,
-     * evitamos que el formulario intente enviarse.
-     */
-
-    if (form.action.includes("TU_ENDPOINT_FORMSPREE")) {
-
-        event.preventDefault();
-
-        note.textContent =
-            "Añade primero tu endpoint de Formspree para activar el envío.";
-
-    }
-
-});
